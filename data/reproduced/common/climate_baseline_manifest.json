@@ -1,0 +1,29 @@
+{
+  "url": "https://power.larc.nasa.gov/api/temporal/daily/point",
+  "start": 2001,
+  "end": 2021,
+  "frequency": "daily",
+  "parameters": [
+    "T2M",
+    "RH2M"
+  ],
+  "bas": [
+    "ERCO",
+    "MISO",
+    "PJM",
+    "CISO",
+    "SWPP",
+    "NYIS"
+  ],
+  "rows": 46020,
+  "warm_rows": 23184,
+  "raw_files": [
+    "data/raw/nasa_power_climate_ERCO_2001_2021.json",
+    "data/raw/nasa_power_climate_MISO_2001_2021.json",
+    "data/raw/nasa_power_climate_PJM_2001_2021.json",
+    "data/raw/nasa_power_climate_CISO_2001_2021.json",
+    "data/raw/nasa_power_climate_SWPP_2001_2021.json",
+    "data/raw/nasa_power_climate_NYIS_2001_2021.json"
+  ],
+  "processed": "data/reproduced/common/nasa_climate_baseline_2001_2021_daily.csv"
+}

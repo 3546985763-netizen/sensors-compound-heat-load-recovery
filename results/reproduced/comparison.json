@@ -1,0 +1,451 @@
+{
+  "csv": {
+    "data/reproduced/common/climate_baseline_2001_2021_summary.csv": {
+      "rows": 6,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/common/nasa_climate_baseline_2001_2021_daily.csv": {
+      "rows": 46020,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/legacy/climate_strata.csv": {
+      "rows": 6,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/legacy/compound_humid_heat_events.csv": {
+      "rows": 358,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/legacy/eia930_aux_event_features.csv": {
+      "rows": 358,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/legacy/eia930_aux_panel.csv": {
+      "rows": 840204,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/legacy/eia930_aux_panel_wide.csv": {
+      "rows": 210267,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/legacy/eia_nasa_hourly_panel.csv": {
+      "rows": 210299,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/legacy/hourly_multisource_panel.csv": {
+      "rows": 210299,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/utc/climate_strata.csv": {
+      "rows": 6,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/utc/compound_humid_heat_events.csv": {
+      "rows": 358,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/utc/eia930_aux_event_features.csv": {
+      "rows": 358,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/utc/eia930_aux_panel.csv": {
+      "rows": 840367,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/utc/eia930_aux_panel_wide.csv": {
+      "rows": 210315,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/utc/eia_nasa_hourly_panel.csv": {
+      "rows": 210383,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "data/reproduced/utc/hourly_multisource_panel.csv": {
+      "rows": 210383,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/causal_pretrend_by_climate.csv": {
+      "rows": 3,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/dsar_main_contrast.csv": {
+      "rows": 1,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/independent_validation_results.csv": {
+      "rows": 5,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/main_contrasts.csv": {
+      "rows": 2,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/main_effects.csv": {
+      "rows": 2,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/main_group_summary.csv": {
+      "rows": 3,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/main_regression.csv": {
+      "rows": 8,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/robustness_results.csv": {
+      "rows": 3,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/robustness_tolerance_events.csv": {
+      "rows": 358,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/robustness_wbt90_events.csv": {
+      "rows": 765,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/validation_ghcnh_station_events.csv": {
+      "rows": 370,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/validation_ghcnh_window_confirmation_events.csv": {
+      "rows": 174,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/validation_leave_one_ba.csv": {
+      "rows": 6,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/b3_relief_equivalence.csv": {
+      "rows": 5,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/b4_intensity_mitigation.csv": {
+      "rows": 5,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/eia930_aux_group_contrasts.csv": {
+      "rows": 12,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/eia930_aux_regressions.csv": {
+      "rows": 43,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/f1_f3_mediation_robustness.csv": {
+      "rows": 9,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/f2_interaction_robustness.csv": {
+      "rows": 5,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/f2_leave_one_ba.csv": {
+      "rows": 4,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/f2_pre_stress_refutation.csv": {
+      "rows": 2,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/mechanism_adaptation_interactions.csv": {
+      "rows": 2,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/mechanism_correlations.csv": {
+      "rows": 16,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/mechanism_event_features.csv": {
+      "rows": 358,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/mechanism_group_contrasts.csv": {
+      "rows": 11,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/mechanism_mediation.csv": {
+      "rows": 6,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/mechanism_regressions.csv": {
+      "rows": 62,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/mechanism_relief_leave_one_ba.csv": {
+      "rows": 4,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/mechanisms/mechanism_relief_moderation.csv": {
+      "rows": 5,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/independent_validation_results.csv": {
+      "rows": 5,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/main_contrasts.csv": {
+      "rows": 2,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/main_effects.csv": {
+      "rows": 2,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/main_group_summary.csv": {
+      "rows": 3,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/main_regression.csv": {
+      "rows": 8,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/robustness_results.csv": {
+      "rows": 3,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/robustness_tolerance_events.csv": {
+      "rows": 358,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/robustness_wbt90_events.csv": {
+      "rows": 765,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/validation_ghcnh_station_events.csv": {
+      "rows": 370,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/validation_ghcnh_window_confirmation_events.csv": {
+      "rows": 174,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/validation_leave_one_ba.csv": {
+      "rows": 6,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/b3_relief_equivalence.csv": {
+      "rows": 5,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/b4_intensity_mitigation.csv": {
+      "rows": 5,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/eia930_aux_group_contrasts.csv": {
+      "rows": 12,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/eia930_aux_regressions.csv": {
+      "rows": 43,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/f1_f3_mediation_robustness.csv": {
+      "rows": 9,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/f2_interaction_robustness.csv": {
+      "rows": 5,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/f2_leave_one_ba.csv": {
+      "rows": 4,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/f2_pre_stress_refutation.csv": {
+      "rows": 2,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/mechanism_adaptation_interactions.csv": {
+      "rows": 2,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/mechanism_correlations.csv": {
+      "rows": 16,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/mechanism_event_features.csv": {
+      "rows": 358,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/mechanism_group_contrasts.csv": {
+      "rows": 11,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/mechanism_mediation.csv": {
+      "rows": 6,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/mechanism_regressions.csv": {
+      "rows": 62,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/mechanism_relief_leave_one_ba.csv": {
+      "rows": 4,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/utc/mechanisms/mechanism_relief_moderation.csv": {
+      "rows": 5,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/figure_data/rq2_main.csv": {
+      "rows": 4,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/figure_data/rq2_robustness.csv": {
+      "rows": 3,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/figure_data/rq2_validation.csv": {
+      "rows": 11,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/figure_data/rq3_interaction.csv": {
+      "rows": 6,
+      "max_absolute_numeric_delta": 0.0
+    },
+    "results/reproduced/legacy/figure_data/rq4_dose.csv": {
+      "rows": 5,
+      "max_absolute_numeric_delta": 0.0
+    }
+  },
+  "table_cells": {
+    "table1_models": {
+      "published_rows": 15,
+      "unmatched_published": [],
+      "unmatched_generated": []
+    },
+    "table2_ablation": {
+      "published_rows": 9,
+      "unmatched_published": [],
+      "unmatched_generated": []
+    },
+    "table3_formation": {
+      "published_rows": 7,
+      "unmatched_published": [],
+      "unmatched_generated": []
+    },
+    "table4_mitigation": {
+      "published_rows": 2,
+      "unmatched_published": [],
+      "unmatched_generated": []
+    },
+    "tableS1_groups": {
+      "published_rows": 6,
+      "unmatched_published": [],
+      "unmatched_generated": []
+    },
+    "tableS2_adjusted": {
+      "published_rows": 9,
+      "unmatched_published": [],
+      "unmatched_generated": []
+    },
+    "tableS3_checks": {
+      "published_rows": 17,
+      "unmatched_published": [],
+      "unmatched_generated": []
+    },
+    "tableS4_mediation": {
+      "published_rows": 16,
+      "unmatched_published": [],
+      "unmatched_generated": []
+    },
+    "tableS5_interactions": {
+      "published_rows": 14,
+      "unmatched_published": [],
+      "unmatched_generated": []
+    },
+    "tableS6_supply": {
+      "published_rows": 57,
+      "unmatched_published": [],
+      "unmatched_generated": []
+    },
+    "tableS7_mitigation": {
+      "published_rows": 20,
+      "unmatched_published": [],
+      "unmatched_generated": []
+    }
+  },
+  "utc_display": {
+    "all_events": {
+      "rendered": {
+        "dry_mean_h": "15.10",
+        "humid_mean_h": "11.37",
+        "difference_h": "3.73",
+        "ci_low_95_h": "1.30",
+        "ci_high_95_h": "6.08",
+        "permutation_p_two_sided": "0.00315"
+      },
+      "matches_paper": true
+    },
+    "2025_time_out": {
+      "rendered": {
+        "dry_minus_humid_h": "2.21",
+        "bootstrap_ci_low_h": "-2.50",
+        "bootstrap_ci_high_h": "6.73"
+      },
+      "matches_paper": true
+    },
+    "leave_out_NYIS": {
+      "rendered": {
+        "dry_minus_humid_h": "-1.34",
+        "bootstrap_ci_low_h": "-4.10",
+        "bootstrap_ci_high_h": "1.42"
+      },
+      "matches_paper": true
+    },
+    "F1_main_capped": {
+      "rendered": {
+        "indirect": "4.34",
+        "event_boot_ci_low": "1.32",
+        "event_boot_ci_high": "7.03"
+      },
+      "matches_paper": true
+    },
+    "F2_recovery_main": {
+      "rendered": {
+        "coef": "2.32",
+        "p_holm_family": "0.132"
+      },
+      "matches_paper": true
+    },
+    "F2_GHCNh_station_peak": {
+      "rendered": {
+        "coef": "1.68",
+        "p_holm_family": "0.063"
+      },
+      "matches_paper": true
+    },
+    "B4_NASA_peak_intensity": {
+      "rendered": {
+        "gap_change_q25_q75": "4.16",
+        "gap_change_boot_ci_low": "0.31",
+        "gap_change_boot_ci_high": "8.03"
+      },
+      "matches_paper": true
+    },
+    "B3_GHCNh_WBT_6h": {
+      "rendered": {
+        "shrink_boot_ci_low": "-0.66",
+        "shrink_boot_ci_high": "4.90"
+      },
+      "matches_paper": true
+    },
+    "aux_post6_anomaly_humid": {
+      "rendered": [
+        "-0.16",
+        "-3.00",
+        "2.68",
+        "0.911"
+      ],
+      "matches_paper": true
+    }
+  },
+  "known_manuscript_difference": {
+    "location": "Main Section 4.2, humid group HC3 standard error",
+    "main_text": "1.886",
+    "supplementary_table_S2": "1.887",
+    "recomputed_at_three_decimals": "1.887",
+    "recomputed_unrounded": 1.8868843048600852
+  }
+}

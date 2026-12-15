@@ -1,0 +1,6 @@
+row_id,label,gap_change_h,ci_low_h,ci_high_h,n,group
+B4_NASA_peak_intensity,NASA peak WBT excess · primary,4.78423638052418,1.2244260037952222,8.30877645069047,238,primary
+B4_NASA_peak_intensity_tolerance10,NASA peak · alternative recovery,3.5438093363192342,1.0365066074835687,6.699361762443256,238,alternative
+B4_NASA_mean_intensity,NASA mean WBT excess,4.061560926725728,0.8593229123916132,6.937633187047329,238,primary
+B4_NASA_mean_intensity_tolerance10,NASA mean · alternative recovery,3.02534521561937,0.6672662411321114,5.216038275902364,238,alternative
+B4_GHCNh_station_intensity,GHCNh station peak · independent,8.892752596976898,4.104559546450992,13.98705345604784,235,validation

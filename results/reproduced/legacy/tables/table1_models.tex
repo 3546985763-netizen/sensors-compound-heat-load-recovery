@@ -1,0 +1,37 @@
+% 统计来源：results/reference/dsar/legacy/model_validation_metrics.csv、results/reference/dsar/legacy/model_test_metrics.csv、results/reference/dsar/legacy/model_run_metadata.json
+\begin{table}[htbp]
+\centering
+\caption{DSAR 与经典方法的恢复时长预测表现}
+\label{tab:results-models}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.3\linewidth}>{\centering\arraybackslash}p{0.115\linewidth}>{\centering\arraybackslash}p{0.115\linewidth}>{\centering\arraybackslash}p{0.105\linewidth}>{\centering\arraybackslash}p{0.135\linewidth}>{\centering\arraybackslash}p{0.09\linewidth}@{}}
+\toprule
+方法 & MAE（小时） & RMSE（小时） & sMAPE & 误差 $\leq$12 小时 & $R^2$ \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{A\quad 2024 年验证集（90 个事件）}} \\
+训练期中位数 & 9.167 & 9.791 & 0.784 & 1.000 & -0.031 \\
+持续性预测 & 8.633 & 12.384 & 0.802 & 0.678 & -0.650 \\
+普通最小二乘 & 8.635 & 10.667 & 0.759 & 0.778 & -0.224 \\
+岭回归 & 8.436 & 10.270 & 0.735 & 0.844 & -0.135 \\
+随机森林 & 4.435 & 5.705 & 0.492 & 0.956 & 0.650 \\
+梯度提升 & 4.364 & 5.642 & 0.485 & 0.944 & 0.658 \\
+\textbf{DSAR} & \textbf{3.916} & \textbf{5.763} & \textbf{0.450} & \textbf{0.933} & \textbf{0.643} \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{B\quad 2025 年测试集（109 个事件）}} \\
+训练期中位数 & 9.706 & 10.180 & 0.917 & 1.000 & -0.00047 \\
+持续性预测 & 9.101 & 12.366 & 0.984 & 0.651 & -0.476 \\
+普通最小二乘 & 9.027 & 10.607 & 0.870 & 0.734 & -0.086 \\
+岭回归 & 9.046 & 10.546 & 0.872 & 0.761 & -0.074 \\
+随机森林 & 4.926 & 6.795 & 0.607 & 0.872 & 0.554 \\
+梯度提升 & 5.506 & 7.536 & 0.687 & 0.844 & 0.452 \\
+\textbf{DSAR} & \textbf{4.494} & \textbf{7.057} & \textbf{0.554} & \textbf{0.872} & \textbf{0.519} \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+各方法使用相同的事件切分。2022--2023 年 159 个事件用于训练，2024 年用于验证和选型，2025 年用于测试。四个学习型对照与 DSAR 使用共同输入，两个简单基准使用历史记录。预测目标是按完整事件资料构建的有上限恢复时间，右删失事件记录为 24 小时。sMAPE 和误差不超过 12 小时的比例均以小数表示，MAE 为主要评价指标。
+\end{minipage}
+\end{table}

@@ -1,0 +1,8 @@
+{
+  "n_events": 238,
+  "dry_humid_only": true,
+  "mediation_bootstrap_reps": 1000,
+  "cluster_bootstrap_reps": 500,
+  "relief_bootstrap_reps": 500,
+  "note": "Statistical pathway/moderation evidence; causal mediation is not claimed."
+}

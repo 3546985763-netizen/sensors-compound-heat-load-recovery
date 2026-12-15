@@ -1,0 +1,35 @@
+% 统计来源：results/reproduced/legacy/main_group_summary.csv、results/reproduced/legacy/main_contrasts.csv
+\begin{table}[H]
+\centering
+\caption{恢复时长的分组摘要与原始组间差异}
+\label{tab:supp-groups}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\par\smallskip
+\noindent\textbf{A\quad 按气候背景分组}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.11\linewidth}>{\centering\arraybackslash}p{0.08\linewidth}>{\centering\arraybackslash}p{0.075\linewidth}>{\centering\arraybackslash}p{0.1\linewidth}>{\centering\arraybackslash}p{0.1\linewidth}>{\centering\arraybackslash}p{0.1\linewidth}>{\centering\arraybackslash}p{0.105\linewidth}>{\centering\arraybackslash}p{0.11\linewidth}>{\centering\arraybackslash}p{0.105\linewidth}@{}}
+\toprule
+气候组 & 事件数 & 区数 & \shortstack{恢复\\均值} & \shortstack{恢复\\中位数} & \shortstack{恢复\\SD} & 删失率（\%） & \shortstack{事件持续\\均值} & \shortstack{源一致性\\均值} \\
+\midrule
+干燥 & 131 & 2 & 14.870 & 17 & 9.565 & 43.5 & 10.298 & 0.625 \\
+过渡 & 120 & 2 & 13.300 & 12 & 9.869 & 40.0 & 10.967 & 0.663 \\
+湿润 & 107 & 2 & 11.308 & 7 & 9.966 & 31.8 & 8.308 & 0.554 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{B\quad 干燥组减湿润组的均值差}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.14\linewidth}>{\centering\arraybackslash}p{0.115\linewidth}>{\centering\arraybackslash}p{0.17\linewidth}>{\centering\arraybackslash}p{0.095\linewidth}>{\centering\arraybackslash}p{0.155\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}>{\centering\arraybackslash}p{0.095\linewidth}@{}}
+\toprule
+样本 & $n$（干/湿） & \shortstack{恢复均值\\（干/湿）} & 均值差 & 95\% CI & \shortstack{置换检验\\$p$} & \shortstack{秩检验\\$p$} \\
+\midrule
+全样本 & 131/107 & 14.870/11.308 & 3.562 & \([1.068,\,6.046]\) & 0.00535 & 0.00811 \\
+未删失事件 & 74/73 & 7.838/5.397 & 2.441 & \([0.336,\,4.503]\) & 0.0221 & 0.0359 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+恢复时长及持续时间均以小时为单位。组均值对事件等权，观察上限为 24 小时。B 的区间按气候组分层重抽样 10\,000 次，两项检验均为双侧。
+\end{minipage}
+\end{table}

@@ -1,0 +1,4 @@
+family,spec,analysis,n_total,n_dry,n_humid,dry_mean_h,humid_mean_h,dry_minus_humid_h,bootstrap_ci_low_h,bootstrap_ci_high_h,one_sided_mannwhitney_p,direction_pass,significance_pass,pass
+robustness,uncensored_only,uncensored_only,223,73,73,8.027397260273972,5.493150684931507,2.534246575342465,0.6982876712328765,4.47945205479452,0.0041792138147507835,True,True,True
+robustness,tolerance_10pct_two_hours,tolerance_10pct_two_hours,358,131,107,9.312977099236642,5.205607476635514,4.107369622601128,1.813512163801098,6.229599771705787,5.616491038639183e-06,True,True,True
+robustness,nasa_wetbulb_q90_only,nasa_wetbulb_q90_only,765,260,286,14.492307692307692,11.734265734265735,2.7580419580419573,1.139160839160839,4.42909965034965,7.276385195441669e-05,True,True,True

@@ -1,0 +1,28 @@
+% 统计来源：results/reproduced/legacy/main_regression.csv
+\begin{table}[H]
+\centering
+\caption{恢复时长的描述性条件回归}
+\label{tab:supp-adjusted}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\centering\arraybackslash}p{0.13\linewidth}>{\centering\arraybackslash}p{0.15\linewidth}>{\centering\arraybackslash}p{0.21\linewidth}>{\centering\arraybackslash}p{0.115\linewidth}@{}}
+\toprule
+回归项 & 系数 & HC3 SE & 95\% CI & $p$ \\
+\midrule
+截距 & 5.038 & 5.630 & \([-5.997,\,16.074]\) & 0.371 \\
+过渡组 & -0.236 & 1.458 & \([-3.094,\,2.623]\) & 0.872 \\
+湿润组 & -0.710 & 1.887 & \([-4.409,\,2.988]\) & 0.707 \\
+事件持续时间 & 0.099 & 0.086 & \([-0.069,\,0.267]\) & 0.248 \\
+峰值负荷异常 & 35.207 & 5.062 & \([25.285,\,45.129]\) & \(3.53\times10^{-12}\) \\
+事件内最高湿球温度 & 0.228 & 0.277 & \([-0.315,\,0.770]\) & 0.411 \\
+事件前负荷斜率 & 87.658 & 41.421 & \([6.475,\,168.841]\) & 0.0343 \\
+源一致性 & -3.690 & 2.536 & \([-8.661,\,1.281]\) & 0.146 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+干燥组为参照。样本包含六个平衡区的 358 个事件，$R^2=0.282$。HC3 SE 为异方差稳健标准误。峰值负荷异常以相对基线的比例计。
+\end{minipage}
+\end{table}

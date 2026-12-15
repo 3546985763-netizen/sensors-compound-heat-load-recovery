@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504.566929pt" height="306.141732pt" viewBox="0 0 504.566929 306.141732" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T19:46:28.486732</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 306.141732 
+L 504.566929 306.141732 
+L 504.566929 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 101.203362 252.020881 
+L 501.566685 252.020881 
+L 501.566685 3.000244 
+L 101.203362 3.000244 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 126.22607 252.020881 
+L 126.22607 3.000244 
+" clip-path="url(#p231c66b35d)" style="fill: none; stroke: #172936; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_2">
+      <path d="M 126.22607 252.020881 
+L 126.22607 3.000244 
+" clip-path="url(#p231c66b35d)" style="fill: none; stroke: #e5ecee; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_3">
+      <defs>
+       <path id="m3e4d515b88" d="M 0 0 
+L 0 3 
+" style="stroke: #172936; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3e4d515b88" x="126.22607" y="252.020881" style="fill: #172936; stroke: #172936; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="126.22607" y="263.839241" transform="rotate(-0 126.22607 263.839241)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_4">
+      <path d="M 176.271485 252.020881 
+L 176.271485 3.000244 
+" clip-path="url(#p231c66b35d)" style="fill: none; stroke: #e5ecee; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m3e4d515b88" x="176.271485" y="252.020881" style="fill: #172936; stroke: #172936; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="176.271485" y="263.839241" transform="rotate(-0 176.271485 263.839241)">1</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_6">
+      <path d="M 226.316901 252.020881 
+L 226.316901 3.000244 
+" clip-path="url(#p231c66b35d)" style="fill: none; stroke: #e5ecee; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m3e4d515b88" x="226.316901" y="252.020881" style="fill: #172936; stroke: #172936; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="226.316901" y="263.839241" transform="rotate(-0 226.316901 263.839241)">2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_8">
+      <path d="M 276.362316 252.020881 
+L 276.362316 3.000244 
+" clip-path="url(#p231c66b35d)" style="fill: none; stroke: #e5ecee; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m3e4d515b88" x="276.362316" y="252.020881" style="fill: #172936; stroke: #172936; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="276.362316" y="263.839241" transform="rotate(-0 276.362316 263.839241)">3</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_10">
+      <path d="M 326.407731 252.020881 
+L 326.407731 3.000244 
+" clip-path="url(#p231c66b35d)" style="fill: none; stroke: #e5ecee; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m3e4d515b88" x="326.407731" y="252.020881" style="fill: #172936; stroke: #172936; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="326.407731" y="263.839241" transform="rotate(-0 326.407731 263.839241)">4</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_12">
+      <path d="M 376.453147 252.020881 
+L 376.453147 3.000244 
+" clip-path="url(#p231c66b35d)" style="fill: none; stroke: #e5ecee; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m3e4d515b88" x="376.453147" y="252.020881" style="fill: #172936; stroke: #172936; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="376.453147" y="263.839241" transform="rotate(-0 376.453147 263.839241)">5</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_14">
+      <path d="M 426.498562 252.020881 
+L 426.498562 3.000244 
+" clip-path="url(#p231c66b35d)" style="fill: none; stroke: #e5ecee; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m3e4d515b88" x="426.498562" y="252.020881" style="fill: #172936; stroke: #172936; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="426.498562" y="263.839241" transform="rotate(-0 426.498562 263.839241)">6</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_16">
+      <path d="M 476.543977 252.020881 
+L 476.543977 3.000244 
+" clip-path="url(#p231c66b35d)" style="fill: none; stroke: #e5ecee; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m3e4d515b88" x="476.543977" y="252.020881" style="fill: #172936; stroke: #172936; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="476.543977" y="263.839241" transform="rotate(-0 476.543977 263.839241)">7</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172936" x="301.385024" y="276.552131" transform="rotate(-0 301.385024 276.552131)">干湿组恢复时长差（小时）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_18"/>
+     <g id="text_10">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172936" x="96.203362" y="17.395536" transform="rotate(-0 96.203362 17.395536)">仅未删失事件</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_19"/>
+     <g id="text_11">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172936" x="96.203362" y="130.586735" transform="rotate(-0 96.203362 130.586735)">放宽基线带</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_20"/>
+     <g id="text_12">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172936" x="96.203362" y="243.777933" transform="rotate(-0 96.203362 243.777933)">NASA 湿球第 90 百分位</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 101.203362 252.020881 
+L 501.566685 252.020881 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="rq2_robustness:bar:uncensored_only:0">
+    <path d="M 141.685536 14.319364 
+L 352.528251 14.319364 
+" clip-path="url(#p231c66b35d)" style="fill: none; stroke: #0b6e69; stroke-width: 1.35"/>
+   </g>
+   <g id="rq2_robustness:interval:uncensored_only:0">
+    <defs>
+     <path id="mf09d6a5b1e" d="M 0 3.2 
+L 0 -3.2 
+" style="stroke: #0b6e69; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#p231c66b35d)">
+     <use xlink:href="#mf09d6a5b1e" x="141.685536" y="14.319364" style="fill: #0b6e69; stroke: #0b6e69; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq2_robustness:interval:uncensored_only:1">
+    <g clip-path="url(#p231c66b35d)">
+     <use xlink:href="#mf09d6a5b1e" x="352.528251" y="14.319364" style="fill: #0b6e69; stroke: #0b6e69; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq2_robustness:bar:tolerance_10pct_two_hours:0">
+    <path d="M 219.642066 127.510563 
+L 446.986942 127.510563 
+" clip-path="url(#p231c66b35d)" style="fill: none; stroke: #0b6e69; stroke-width: 1.35"/>
+   </g>
+   <g id="rq2_robustness:interval:tolerance_10pct_two_hours:0">
+    <g clip-path="url(#p231c66b35d)">
+     <use xlink:href="#mf09d6a5b1e" x="219.642066" y="127.510563" style="fill: #0b6e69; stroke: #0b6e69; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq2_robustness:interval:tolerance_10pct_two_hours:1">
+    <g clip-path="url(#p231c66b35d)">
+     <use xlink:href="#mf09d6a5b1e" x="446.986942" y="127.510563" style="fill: #0b6e69; stroke: #0b6e69; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq2_robustness:bar:nasa_wetbulb_q90_only:0">
+    <path d="M 184.647968 240.701761 
+L 351.538929 240.701761 
+" clip-path="url(#p231c66b35d)" style="fill: none; stroke: #0b6e69; stroke-width: 1.35"/>
+   </g>
+   <g id="rq2_robustness:interval:nasa_wetbulb_q90_only:0">
+    <g clip-path="url(#p231c66b35d)">
+     <use xlink:href="#mf09d6a5b1e" x="184.647968" y="240.701761" style="fill: #0b6e69; stroke: #0b6e69; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="rq2_robustness:interval:nasa_wetbulb_q90_only:1">
+    <g clip-path="url(#p231c66b35d)">
+     <use xlink:href="#mf09d6a5b1e" x="351.538929" y="240.701761" style="fill: #0b6e69; stroke: #0b6e69; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #596775" x="101.203362" y="302.557486" transform="rotate(-0 101.203362 302.557486)">正值表示干燥组恢复时长较长。</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #596775" x="361.536426" y="16.007841" transform="rotate(-0 361.536426 16.007841)">p=0.0179</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #596775" x="455.995116" y="129.199039" transform="rotate(-0 455.995116 129.199039)">p=2.69e-05</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #596775" x="360.547104" y="242.390238" transform="rotate(-0 360.547104 242.390238)">p=0.000315</text>
+   </g>
+   <g id="rq2_robustness:estimate:uncensored_only">
+    <defs>
+     <path id="mb4dd312d51" d="M 0 2.65 
+C 0.702788 2.65 1.376887 2.370779 1.873833 1.873833 
+C 2.370779 1.376887 2.65 0.702788 2.65 0 
+C 2.65 -0.702788 2.370779 -1.376887 1.873833 -1.873833 
+C 1.376887 -2.370779 0.702788 -2.65 0 -2.65 
+C -0.702788 -2.65 -1.376887 -2.370779 -1.873833 -1.873833 
+C -2.370779 -1.376887 -2.65 -0.702788 -2.65 0 
+C -2.65 0.702788 -2.370779 1.376887 -1.873833 1.873833 
+C -1.376887 2.370779 -0.702788 2.65 0 2.65 
+z
+" style="stroke: #0b6e69"/>
+    </defs>
+    <g clip-path="url(#p231c66b35d)">
+     <use xlink:href="#mb4dd312d51" x="248.365788" y="14.319364" style="fill: #0b6e69; stroke: #0b6e69"/>
+    </g>
+   </g>
+   <g id="rq2_robustness:estimate:tolerance_10pct_two_hours">
+    <g clip-path="url(#p231c66b35d)">
+     <use xlink:href="#mb4dd312d51" x="336.504645" y="127.510563" style="fill: #0b6e69; stroke: #0b6e69"/>
+    </g>
+   </g>
+   <g id="rq2_robustness:estimate:nasa_wetbulb_q90_only">
+    <g clip-path="url(#p231c66b35d)">
+     <use xlink:href="#mb4dd312d51" x="266.143252" y="240.701761" style="fill: #0b6e69; stroke: #0b6e69"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p231c66b35d">
+   <rect x="101.203362" y="3.000244" width="400.363323" height="249.020637"/>
+  </clipPath>
+ </defs>
+</svg>

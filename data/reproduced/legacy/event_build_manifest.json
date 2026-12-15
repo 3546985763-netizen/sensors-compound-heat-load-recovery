@@ -1,0 +1,78 @@
+{
+  "panel_rows": 210299,
+  "panel_bas": [
+    "CISO",
+    "ERCO",
+    "MISO",
+    "NYIS",
+    "PJM",
+    "SWPP"
+  ],
+  "station_match_rate": 0.9443506626279725,
+  "events": 358,
+  "events_by_ba": {
+    "SWPP": 83,
+    "NYIS": 78,
+    "MISO": 69,
+    "CISO": 53,
+    "PJM": 51,
+    "ERCO": 24
+  },
+  "events_by_year": {
+    "2022": 77,
+    "2023": 82,
+    "2024": 90,
+    "2025": 109
+  },
+  "censored_rate": 0.388268156424581,
+  "climate": [
+    {
+      "ba": "CISO",
+      "climate_wbt_mean": 11.86338739213707,
+      "climate_rh_mean": 34.10285196687371,
+      "climate_wbt_p90": 15.818232673876707,
+      "climate_reference": "NASA_POWER_daily_2001_2021",
+      "climate_tier": "dry"
+    },
+    {
+      "ba": "NYIS",
+      "climate_wbt_mean": 13.800474526110197,
+      "climate_rh_mean": 81.22211438923395,
+      "climate_wbt_p90": 20.032902962962712,
+      "climate_reference": "NASA_POWER_daily_2001_2021",
+      "climate_tier": "dry"
+    },
+    {
+      "ba": "MISO",
+      "climate_wbt_mean": 16.953064701891183,
+      "climate_rh_mean": 73.91262939958592,
+      "climate_wbt_p90": 23.31222982698942,
+      "climate_reference": "NASA_POWER_daily_2001_2021",
+      "climate_tier": "transition"
+    },
+    {
+      "ba": "PJM",
+      "climate_wbt_mean": 17.358223086259613,
+      "climate_rh_mean": 72.2113483436853,
+      "climate_wbt_p90": 22.866495831149926,
+      "climate_reference": "NASA_POWER_daily_2001_2021",
+      "climate_tier": "transition"
+    },
+    {
+      "ba": "SWPP",
+      "climate_wbt_mean": 19.004742318034584,
+      "climate_rh_mean": 64.46647256728778,
+      "climate_wbt_p90": 23.740391246392537,
+      "climate_reference": "NASA_POWER_daily_2001_2021",
+      "climate_tier": "humid"
+    },
+    {
+      "ba": "ERCO",
+      "climate_wbt_mean": 21.69681284453471,
+      "climate_rh_mean": 66.10413302277432,
+      "climate_wbt_p90": 24.70414240616461,
+      "climate_reference": "NASA_POWER_daily_2001_2021",
+      "climate_tier": "humid"
+    }
+  ]
+}

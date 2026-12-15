@@ -1,0 +1,62 @@
+% 统计来源：results/reproduced/legacy/mechanisms/b3_relief_equivalence.csv、results/reproduced/legacy/mechanisms/b4_intensity_mitigation.csv、results/reproduced/legacy/mechanisms/mechanism_regressions.csv、results/reproduced/legacy/mechanisms/mechanism_correlations.csv
+\begin{table}[H]
+\centering
+\caption{湿球缓解与暴露剂量检验}
+\label{tab:supp-mitigation}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\par\smallskip
+\noindent\textbf{A\quad 峰后湿球下降}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.179\linewidth}>{\centering\arraybackslash}p{0.061\linewidth}>{\centering\arraybackslash}p{0.08\linewidth}>{\centering\arraybackslash}p{0.157\linewidth}>{\centering\arraybackslash}p{0.09\linewidth}>{\centering\arraybackslash}p{0.091\linewidth}>{\centering\arraybackslash}p{0.174\linewidth}>{\centering\arraybackslash}p{0.075\linewidth}@{}}
+\toprule
+规格 & $n$ & 交互项 & HC3 95\% CI & $p$ & 缩小量 & 缩小量 95\% CI & 主要缓解 \\
+\midrule
+NASA 3 小时 & 238 & 2.706 & \([0.091,\,5.321]\) & 0.0425 & -3.686 & \([-7.276,\,-0.167]\) & 排除 \\
+NASA 6 小时 & 238 & 2.221 & \([0.361,\,4.081]\) & 0.0193 & -4.083 & \([-7.453,\,-0.571]\) & 排除 \\
+NASA 12 小时 & 238 & 1.374 & \([-0.177,\,2.926]\) & 0.0826 & -2.991 & \([-6.446,\,0.562]\) & 排除 \\
+站点 6 小时 & 235 & 0.534 & \([-1.999,\,3.067]\) & 0.679 & -0.594 & \([-3.338,\,1.827]\) & 未排除 \\
+NASA 6 小时，替代恢复 & 238 & 0.317 & \([-0.990,\,1.625]\) & 0.634 & -0.583 & \([-2.949,\,2.001]\) & 未排除 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{B\quad 湿球超阈值剂量}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.175\linewidth}>{\centering\arraybackslash}p{0.05\linewidth}>{\centering\arraybackslash}p{0.07\linewidth}>{\centering\arraybackslash}p{0.15\linewidth}>{\centering\arraybackslash}p{0.088\linewidth}>{\centering\arraybackslash}p{0.098\linewidth}>{\centering\arraybackslash}p{0.085\linewidth}>{\centering\arraybackslash}p{0.156\linewidth}@{}}
+\toprule
+规格 & $n$ & 交互项 & HC3 95\% CI & $p$ & $q_{25}/q_{75}$ & 组差变化 & 变化 95\% CI \\
+\midrule
+NASA 峰值 & 238 & 2.666 & \([0.734,\,4.599]\) & 0.00685 & 2.13/3.92 & 4.784 & \([1.224,\,8.309]\) \\
+NASA 峰值，替代恢复 & 238 & 1.975 & \([0.438,\,3.512]\) & 0.0118 & 2.13/3.92 & 3.544 & \([1.037,\,6.699]\) \\
+NASA 平均值 & 238 & 3.110 & \([0.674,\,5.545]\) & 0.0123 & 1.62/2.92 & 4.062 & \([0.859,\,6.938]\) \\
+NASA 平均值，替代恢复 & 238 & 2.316 & \([0.434,\,4.199]\) & 0.0159 & 1.62/2.92 & 3.025 & \([0.667,\,5.216]\) \\
+GHCNh 站点强度 & 235 & 2.496 & \([1.199,\,3.792]\) & 0.000162 & 0.08/3.64 & 8.893 & \([4.105,\,13.987]\) \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{C\quad 峰后 6 小时风速与降水诊断}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}>{\centering\arraybackslash}p{0.2\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}@{}}
+\toprule
+风速回归项 & 系数 & HC3 SE & 95\% CI & $p$ \\
+\midrule
+风速变化 & -1.633 & 1.024 & \([-3.640,\,0.374]\) & 0.111 \\
+湿润组 $\times$ 风速变化 & 1.466 & 1.418 & \([-1.313,\,4.245]\) & 0.301 \\
+过渡组 $\times$ 风速变化 & 1.204 & 1.340 & \([-1.422,\,3.830]\) & 0.369 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.155\linewidth}>{\centering\arraybackslash}p{0.12\linewidth}>{\centering\arraybackslash}p{0.075\linewidth}>{\centering\arraybackslash}p{0.132\linewidth}>{\centering\arraybackslash}p{0.11\linewidth}>{\centering\arraybackslash}p{0.135\linewidth}>{\centering\arraybackslash}p{0.11\linewidth}@{}}
+\toprule
+指标 & 样本 & $n$ & Pearson $r$ & $p$ & Spearman $r_s$ & $p$ \\
+\midrule
+风速变化 & 全样本 & 358 & -0.006 & 0.904 & -0.009 & 0.864 \\
+累计降水 & 全样本 & 358 & -0.046 & 0.389 & -0.030 & 0.573 \\
+风速变化 & 未删失 & 219 & -0.011 & 0.869 & 0.026 & 0.7 \\
+累计降水 & 未删失 & 219 & -0.001 & 0.99 & 0.043 & 0.527 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+A 的缩小量为低缓解水平的组差减高缓解水平的组差。区间上界低于 0.890 小时才排除主要缓解。B 的组差变化为高剂量组差减低剂量组差，各规格的剂量四分位数以摄氏度计。A、B 的交互项单位为小时/摄氏度，组差量单位为小时并使用事件 bootstrap 区间，样本覆盖四个干湿组平衡区。C 为探索性诊断，风速回归使用六个平衡区的 358 个事件，并纳入持续时间、峰值负荷异常、事件前负荷斜率、气候组和年份。
+\end{minipage}
+\end{table}

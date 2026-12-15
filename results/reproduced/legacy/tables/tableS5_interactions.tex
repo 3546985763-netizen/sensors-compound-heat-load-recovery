@@ -1,0 +1,49 @@
+% 统计来源：results/reproduced/legacy/mechanisms/f2_interaction_robustness.csv、results/reproduced/legacy/mechanisms/f2_leave_one_ba.csv、results/reproduced/legacy/mechanisms/f2_pre_stress_refutation.csv
+\begin{table}[H]
+\centering
+\caption{湿热强度交互与事件前压力代理}
+\label{tab:supp-interactions}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\par\smallskip
+\noindent\textbf{A\quad 核心交互}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.211\linewidth}>{\centering\arraybackslash}p{0.107\linewidth}>{\centering\arraybackslash}p{0.055\linewidth}>{\centering\arraybackslash}p{0.1\linewidth}>{\centering\arraybackslash}p{0.184\linewidth}>{\centering\arraybackslash}p{0.103\linewidth}>{\centering\arraybackslash}p{0.105\linewidth}@{}}
+\toprule
+设定 & 单位 & $n$ & 系数 & HC3 95\% CI & $p$ & Holm $p$ \\
+\midrule
+恢复方程，NASA 峰值 & 小时/摄氏度 & 238 & 2.666 & \([0.734,\,4.599]\) & 0.00685 & 0.0222 \\
+峰值异常方程 & 比例/摄氏度 & 238 & 0.02989 & \([0.00877,\,0.05101]\) & 0.00554 & 0.0222 \\
+长期湿球均值 & 小时 & 238 & -2.030 & \([-3.733,\,-0.327]\) & 0.0195 & 0.0277 \\
+长期湿球第 90 百分位 & 小时 & 238 & -2.231 & \([-4.007,\,-0.454]\) & 0.0138 & 0.0277 \\
+恢复方程，站点替代 & 小时/摄氏度 & 235 & 2.496 & \([1.199,\,3.792]\) & 0.000162 & 0.000808 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{B\quad 逐一排除平衡区}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.245\linewidth}>{\centering\arraybackslash}p{0.1\linewidth}>{\centering\arraybackslash}p{0.14\linewidth}>{\centering\arraybackslash}p{0.22\linewidth}>{\centering\arraybackslash}p{0.14\linewidth}@{}}
+\toprule
+设定 & $n$ & 系数 & HC3 95\% CI & $p$ \\
+\midrule
+剔除 CISO & 185 & 1.684 & \([-0.326,\,3.694]\) & 0.101 \\
+剔除 ERCO & 214 & 3.337 & \([1.323,\,5.352]\) & 0.00117 \\
+剔除 NYIS & 160 & 3.795 & \([0.785,\,6.805]\) & 0.0135 \\
+剔除 SWPP & 155 & 5.350 & \([-0.674,\,11.374]\) & 0.0817 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{C\quad 事件前负荷压力代理}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.225\linewidth}>{\centering\arraybackslash}p{0.07\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}>{\centering\arraybackslash}p{0.245\linewidth}>{\centering\arraybackslash}p{0.12\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}@{}}
+\toprule
+变量 & $n$ & 干湿组差 & HC3 95\% CI & $p$ & \shortstack{等效范围\\半宽} \\
+\midrule
+事件前负荷斜率 & 238 & -0.000715 & \([-0.003696,\,0.002265]\) & 0.638 & 0.002705 \\
+事件前负荷波动 & 238 & -0.002688 & \([-0.007060,\,0.001683]\) & 0.228 & 0.004367 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+A、C 覆盖四个平衡区。A 的连续气候背景和湿球强度同时标准化，两项连续背景的系数以小时计。B 的单位为小时/摄氏度，每次覆盖三个平衡区，$p$ 值未纳入 Holm 校正。C 的等效范围以零为中心，半宽为该变量在干湿两组合并样本中标准差的四分之一。交互与压力代理的已报告统计量为系数、区间和 $p$ 值。
+\end{minipage}
+\end{table}

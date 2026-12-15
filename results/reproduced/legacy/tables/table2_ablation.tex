@@ -1,0 +1,31 @@
+% 统计来源：results/reference/dsar/legacy/ablation_validation_metrics.csv、results/reference/dsar/legacy/ablation_metrics.csv、results/reference/dsar/legacy/model_run_metadata.json
+\begin{table}[htbp]
+\centering
+\caption{DSAR 的组件消融比较}
+\label{tab:results-ablation}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.3\linewidth}>{\centering\arraybackslash}p{0.115\linewidth}>{\centering\arraybackslash}p{0.115\linewidth}>{\centering\arraybackslash}p{0.105\linewidth}>{\centering\arraybackslash}p{0.135\linewidth}>{\centering\arraybackslash}p{0.09\linewidth}@{}}
+\toprule
+方法或版本 & MAE（小时） & RMSE（小时） & sMAPE & 误差 $\leq$12 小时 & $R^2$ \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{A\quad 2024 年验证集（90 个事件）}} \\
+\textbf{完整 DSAR} & \textbf{3.916} & \textbf{5.763} & \textbf{0.450} & \textbf{0.933} & \textbf{0.643} \\
+去除源一致性 & 4.071 & 5.933 & 0.465 & 0.922 & 0.621 \\
+去除事件前负荷斜率 & 3.951 & 5.762 & 0.452 & 0.933 & 0.643 \\
+去除显式交互项 & 4.083 & 5.905 & 0.466 & 0.944 & 0.625 \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{B\quad 2025 年测试集（109 个事件）}} \\
+\textbf{完整 DSAR} & \textbf{4.494} & \textbf{7.057} & \textbf{0.554} & \textbf{0.872} & \textbf{0.519} \\
+去除源一致性 & 4.273 & 6.714 & 0.537 & 0.899 & 0.565 \\
+去除事件前负荷斜率 & 4.500 & 7.037 & 0.563 & 0.872 & 0.522 \\
+去除显式交互项 & 4.293 & 6.702 & 0.534 & 0.899 & 0.566 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+各版本用相同事件、时间切分和估计器。移除源一致性或事件前负荷斜率时，同时移除包含该项的乘积项。完整模型依据 2024 年 MAE 锁定，2025 年只用于评估。各指标定义同表~\ref{tab:results-models}。
+\end{minipage}
+\end{table}

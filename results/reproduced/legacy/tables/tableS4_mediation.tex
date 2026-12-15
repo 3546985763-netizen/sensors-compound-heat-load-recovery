@@ -1,0 +1,45 @@
+% 统计来源：results/reproduced/legacy/mechanisms/f1_f3_mediation_robustness.csv、results/reproduced/legacy/mechanisms/mechanism_mediation.csv
+\begin{table}[H]
+\centering
+\caption{峰值异常、持续时间和累计湿球暴露的统计路径}
+\label{tab:supp-mediation}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\par\smallskip
+\noindent\textbf{A\quad 间接路径的两类区间}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.285\linewidth}>{\centering\arraybackslash}p{0.07\linewidth}>{\centering\arraybackslash}p{0.1\linewidth}>{\centering\arraybackslash}p{0.19\linewidth}>{\centering\arraybackslash}p{0.19\linewidth}>{\centering\arraybackslash}p{0.095\linewidth}@{}}
+\toprule
+路径与规格 & $n$ & 间接路径 & \shortstack{事件重抽样\\95\% CI} & \shortstack{平衡区内分层\\95\% CI} & 判断 \\
+\midrule
+峰值异常，主口径 & 238 & 7.324 & \([4.336,\,10.330]\) & \([4.416,\,10.678]\) & 支持 \\
+峰值异常，替代恢复 & 238 & 9.315 & \([6.050,\,12.395]\) & \([6.118,\,12.364]\) & 支持 \\
+峰值异常，对数变换 & 238 & 6.716 & \([3.583,\,9.984]\) & \([3.816,\,9.619]\) & 支持 \\
+峰值异常，仅未删失 & 147 & 1.829 & \([-0.494,\,4.366]\) & \([-0.478,\,4.296]\) & 精度不足 \\
+持续时间，主口径 & 238 & 1.539 & \([0.102,\,3.189]\) & \([0.187,\,3.076]\) & 初步支持 \\
+持续时间，替代恢复 & 238 & 1.865 & \([0.589,\,3.067]\) & \([0.598,\,3.048]\) & 初步支持 \\
+持续时间，仅未删失 & 147 & 0.295 & \([-0.956,\,1.919]\) & \([-0.783,\,2.077]\) & 未获支持 \\
+累计湿球暴露，主口径 & 238 & 1.131 & \([-1.460,\,3.626]\) & \([-1.301,\,3.571]\) & 未获支持 \\
+累计湿球暴露，替代恢复 & 238 & 2.263 & \([-0.152,\,4.347]\) & \([0.035,\,4.420]\) & 不能确认 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{B\quad 路径组成的点估计}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\centering\arraybackslash}p{0.08\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}@{}}
+\toprule
+路径与规格 & $n$ & $a$ & $b$ & $ab$ & 气候直接项 \\
+\midrule
+峰值异常，主口径 & 238 & 0.282 & 26.001 & 7.324 & 0.134 \\
+峰值异常，仅未删失 & 147 & 0.118 & 15.533 & 1.829 & 1.463 \\
+峰值异常，替代恢复 & 238 & 0.282 & 33.067 & 9.315 & -0.032 \\
+峰值异常，对数变换 & 238 & 0.238 & 28.188 & 6.716 & 0.637 \\
+持续时间，主口径 & 238 & 5.686 & 0.271 & 1.539 & 0.134 \\
+累计湿球暴露，主口径 & 238 & 35.504 & 0.032 & 1.131 & 0.440 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+各规格覆盖干湿两组的四个平衡区。间接路径和气候直接项以小时计。$a$ 为气候组与中间变量的系数，$b$ 为该中间变量与恢复时间的条件回归系数，单位随中间变量而变。两类区间分别来自 3\,000 次事件重抽样和 1\,000 次平衡区内分层事件重抽样。峰值异常路径和持续暴露路径的研究意义界限分别为 2 小时和 1 小时。
+\end{minipage}
+\end{table}

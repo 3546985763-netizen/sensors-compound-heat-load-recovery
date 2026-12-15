@@ -1,0 +1,52 @@
+% 统计来源：results/reproduced/legacy/robustness_results.csv、results/reproduced/legacy/independent_validation_results.csv、results/reproduced/legacy/validation_leave_one_ba.csv
+\begin{table}[H]
+\centering
+\caption{恢复差异的稳健性、气象测量与留一检查}
+\label{tab:supp-checks}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\par\smallskip
+\noindent\textbf{A\quad 稳健性设定}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.205\linewidth}>{\centering\arraybackslash}p{0.06\linewidth}>{\centering\arraybackslash}p{0.095\linewidth}>{\centering\arraybackslash}p{0.15\linewidth}>{\centering\arraybackslash}p{0.085\linewidth}>{\centering\arraybackslash}p{0.15\linewidth}>{\centering\arraybackslash}p{0.093\linewidth}>{\centering\arraybackslash}p{0.056\linewidth}@{}}
+\toprule
+设定 & 总 $n$ & $n$（干/湿） & \shortstack{恢复均值\\（干/湿）} & 均值差 & 95\% CI & 单侧 $p$ & 方向 \\
+\midrule
+仅未删失事件 & 219 & 74/73 & 7.838/5.397 & 2.441 & \([0.309,\,4.522]\) & 0.0179 & 同向 \\
+$\pm10\%$、连续 2 小时 & 358 & 131/107 & 9.267/5.065 & 4.202 & \([1.867,\,6.409]\) & \(2.69\times10^{-5}\) & 同向 \\
+仅 NASA 湿球 $q_{90}$ & 765 & 260/286 & 13.869/11.073 & 2.796 & \([1.167,\,4.502]\) & 0.000315 & 同向 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{B\quad 气象测量与时间检查}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.205\linewidth}>{\centering\arraybackslash}p{0.06\linewidth}>{\centering\arraybackslash}p{0.095\linewidth}>{\centering\arraybackslash}p{0.15\linewidth}>{\centering\arraybackslash}p{0.085\linewidth}>{\centering\arraybackslash}p{0.15\linewidth}>{\centering\arraybackslash}p{0.093\linewidth}>{\centering\arraybackslash}p{0.056\linewidth}@{}}
+\toprule
+设定 & 总 $n$ & $n$（干/湿） & \shortstack{恢复均值\\（干/湿）} & 均值差 & 95\% CI & 单侧 $p$ & 方向 \\
+\midrule
+2025 年 & 109 & 26/54 & 12.577/11.741 & 0.836 & \([-4.068,\,5.432]\) & 0.426 & 同向 \\
+站点阈值重建 & 370 & 120/87 & 13.892/12.046 & 1.846 & \([-0.979,\,4.441]\) & 0.057 & 同向 \\
+站点联合阈值确认 & 174 & 54/30 & 17.611/10.100 & 7.511 & \([3.300,\,11.748]\) & 0.000192 & 同向 \\
+高源一致性层 & 179 & 60/45 & 15.167/10.600 & 4.567 & \([0.711,\,8.161]\) & 0.0173 & 同向 \\
+低源一致性层 & 179 & 71/62 & 14.620/11.823 & 2.797 & \([-0.427,\,6.232]\) & 0.0566 & 同向 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{C\quad 留一平衡区检查}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.205\linewidth}>{\centering\arraybackslash}p{0.06\linewidth}>{\centering\arraybackslash}p{0.095\linewidth}>{\centering\arraybackslash}p{0.15\linewidth}>{\centering\arraybackslash}p{0.085\linewidth}>{\centering\arraybackslash}p{0.15\linewidth}>{\centering\arraybackslash}p{0.093\linewidth}>{\centering\arraybackslash}p{0.056\linewidth}@{}}
+\toprule
+设定 & 总 $n$ & $n$（干/湿） & \shortstack{恢复均值\\（干/湿）} & 均值差 & 95\% CI & 单侧 $p$ & 方向 \\
+\midrule
+剔除 CISO & 305 & 78/107 & 18.731/11.308 & 7.422 & \([4.801,\,9.941]\) & \(3.54\times10^{-7}\) & 同向 \\
+剔除 ERCO & 334 & 131/83 & 14.870/12.458 & 2.412 & \([-0.321,\,5.018]\) & 0.0466 & 同向 \\
+剔除 MISO & 289 & 131/107 & 14.870/11.308 & 3.562 & \([0.983,\,6.045]\) & 0.00405 & 同向 \\
+剔除 NYIS & 280 & 53/107 & 9.189/11.308 & -2.120 & \([-5.086,\,0.871]\) & 0.896 & 反向 \\
+剔除 PJM & 307 & 131/107 & 14.870/11.308 & 3.562 & \([0.983,\,6.045]\) & 0.00405 & 同向 \\
+剔除 SWPP & 275 & 131/24 & 14.870/7.333 & 7.537 & \([3.753,\,11.120]\) & 0.000531 & 同向 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+干湿组按事件等权，均值和均值差均以小时计。总样本数可包含过渡组。区间按气候组内重抽样 3\,000 次，$p$ 值来自备择为干燥组较长的单侧 Mann--Whitney 检验。A 的判据为正向且 $p<0.05$，B 保留方向与检验值，C 用于判断是否依赖单个平衡区。站点确认要求至少一半的原事件窗口小时同时达到三个站点阈值。高、低源一致性按中位数 0.649 分层。
+\end{minipage}
+\end{table}

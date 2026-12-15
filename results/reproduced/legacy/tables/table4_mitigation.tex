@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{原时间对齐下恢复差异的缓解候选及证据范围}
+\label{tab:results-mitigation}
+\small
+\renewcommand{\arraystretch}{1.10}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}@{}}
+\toprule
+候选 & 主分析证据 & 稳健性与判断 \\
+\midrule
+需求响应 & 缺少调度、参与率和激励记录 & 暂不可检验。\\
+建筑预冷 & 缺少预冷计划、室内温度和控制记录 & 暂不可检验。\\
+峰后湿热缓解 & NASA 峰后 6 小时的组差缩小量为 $-4.083$ 小时，[$-7.453$, $-0.571$] & 三个 NASA 窗口的区间上界均低于 0.890 小时。站点和替代恢复口径的区间仍包含该界限。\\
+较低湿热冲击剂量 & NASA 峰值强度由第 25 升至第 75 百分位时，组差扩大 4.784 小时，[1.224, 8.309] & 平均强度、替代恢复口径和站点测量均支持较低剂量对应较小组差。\\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.95\linewidth}\footnotesize\raggedright
+方括号为事件 bootstrap 95\% 置信区间。NASA 主估计使用 238 个干湿组事件。峰后缓解的差距缩小量为低缓解水平时的组差减去高缓解水平时的组差。剂量分析报告高强度水平时的组差减去低强度水平时的组差。
+\end{minipage}
+\end{table}
