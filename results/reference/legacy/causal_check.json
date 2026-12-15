@@ -1,0 +1,18 @@
+{
+  "causal_priority_attempted": true,
+  "pretrend": {
+    "dry_minus_humid_mean_pre_slope": 0.0013672382475312956,
+    "mannwhitney_p_two_sided": 0.5896125486042874,
+    "parallel_pretrend_screen_pass": true
+  },
+  "supply_shock_control_columns_found": [],
+  "supply_shock_control_screen_pass": false,
+  "hifld_area_weighted_exposure": false,
+  "station_and_grid_spatial_alignment_screen_pass": false,
+  "fallback_triggered": true,
+  "fallback_reason": [
+    "demand-only EIA endpoint lacks the pre-specified generation/interchange/outage controls",
+    "pilot uses fixed representative points/stations rather than frozen BA-area weighting"
+  ],
+  "final_estimand": "descriptive cross-climate association in event recovery time; no causal claim"
+}

@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "events": "data/reference/legacy/compound_humid_heat_events.csv",
+    "panel": "data/reference/legacy/hourly_multisource_panel.csv"
+  },
+  "primary_contrast": "mean(recovery_hours|dry) - mean(recovery_hours|humid)",
+  "robustness_rule": "positive estimate and one-sided Mann-Whitney p<0.05",
+  "validation_rule": "positive directional estimate; significance reported but not required",
+  "source_agreement_median": 0.6494248683410618,
+  "robustness_pass_count": 3,
+  "robustness_total": 3,
+  "validation_pass_count": 5,
+  "validation_total": 5,
+  "leave_one_ba_stress_test": "retained separately; NYIS exclusion reverses sign, so not used as a headline validation"
+}

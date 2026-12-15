@@ -1,0 +1,20 @@
+{
+  "n_dry_humid_events": 238,
+  "raw_rq1_gap_h": 3.5618178,
+  "meaningful_relief_bound_h": 0.89045445,
+  "bootstrap": {
+    "mediation_event": 3000,
+    "mediation_cluster": 1000,
+    "moderation": 3000,
+    "b3_nasa": 3000
+  },
+  "outputs": [
+    "f2_interaction_robustness.csv",
+    "f2_leave_one_ba.csv",
+    "f2_pre_stress_refutation.csv",
+    "f1_f3_mediation_robustness.csv",
+    "b4_intensity_mitigation.csv",
+    "b3_relief_equivalence.csv"
+  ],
+  "interpretation": "All estimates are descriptive pathway/moderation checks; no causal intervention claim."
+}

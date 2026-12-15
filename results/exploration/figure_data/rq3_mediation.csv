@@ -1,0 +1,10 @@
+row_id,label,path,estimate_h,ci_low_h,ci_high_h,n,setting
+F1_main_capped,Peak excess · primary,peak,7.324123451130692,4.41582678665747,10.67778952900737,238,primary
+F1_tolerance10_twohours,Peak excess · tolerance,peak,9.314728543931567,6.117863612203203,12.364381505370014,238,alternative
+F1_uncensored,Peak excess · uncensored,peak,1.8291282744119624,-0.4778486169443973,4.29554936082988,147,uncensored
+F1_log_peak_measure,Peak excess · log measure,peak,6.716467548354635,3.8157733337704536,9.618753243867861,238,alternative
+F3_duration_capped,Duration · primary,duration,1.5390217646503361,0.18727920257841565,3.075900142385848,238,primary
+F3_duration_tolerance10,Duration · tolerance,duration,1.8646526038501519,0.5984641789888524,3.048238932060231,238,alternative
+F3_duration_uncensored,Duration · uncensored,duration,0.2947617989705226,-0.7829010285815367,2.077379438063791,147,uncensored
+F3_cumulative_capped,Cumulative WBT · primary,cumulative WBT,1.1310866486016833,-1.3006421515271795,3.571163888435689,238,primary
+F3_cumulative_tolerance10,Cumulative WBT · tolerance,cumulative WBT,2.263032340238921,0.034595309033847395,4.41982265632352,238,alternative

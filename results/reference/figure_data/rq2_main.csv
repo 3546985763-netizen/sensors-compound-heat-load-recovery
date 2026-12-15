@@ -1,0 +1,5 @@
+row_id,kind,label,mean_recovery_h,ci_low_h,ci_high_h,n,censored_rate
+dry,group,dry,14.870229007633588,,,131,0.4351145038167939
+transition,group,transition,13.3,,,120,0.4
+humid,group,humid,11.30841121495327,,,107,0.3177570093457944
+dry_minus_humid_capped,contrast,dry minus humid,3.5618177926803174,1.0679763858172235,6.046281301277021,238,

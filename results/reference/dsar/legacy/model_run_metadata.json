@@ -1,0 +1,32 @@
+{
+  "input": "data/reference/legacy/eia_nasa_hourly_panel.csv",
+  "rows_hourly": 210173,
+  "rows_events": 358,
+  "split_sizes": {
+    "train": 159,
+    "validation": 90,
+    "test": 109
+  },
+  "selected_dsar_mode": "full",
+  "single_source_weather": false,
+  "event_definition": "Training-period BA-specific T2M q65 + RH2M q40 + wet-bulb q75, run >= 6 hours; recovery=first 3 hours in +/-5% calendar baseline, censor at 24 hours",
+  "climate_strata_reference": "NASA POWER daily 2001-2021 warm-season wet-bulb means; two BA per dry/transition/humid tier",
+  "baseline_methods": [
+    "seasonal_median",
+    "persistence",
+    "OLS",
+    "Ridge",
+    "RandomForest",
+    "GradientBoosting"
+  ],
+  "innovation": "Dynamic Source-Agreement Recovery (DSAR): backward load-path feature + nonlinear intensity-duration interactions + explicit NASA-GHCNh source-agreement interaction, fit with absolute-error boosting",
+  "estimator_backend": "xgboost+scikit-learn",
+  "validation_selection_rule": "full DSAR MAE must be strictly below all six classical comparators and all three ablations on 2024 validation; test is reported once after lock",
+  "min_duration": 6,
+  "max_recovery": 24,
+  "package_versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1"
+  }
+}

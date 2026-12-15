@@ -1,0 +1,561 @@
+% =========================================================
+% 中文学术论文补充材料 LaTeX 空白模板
+% 编译方式：XeLaTeX
+% 结构：标题、补充内容
+% =========================================================
+
+\documentclass[UTF8,a4paper,zihao=-4]{ctexart}
+
+% =========================================================
+% 页面设置
+% =========================================================
+\usepackage[
+    top=2.5cm,
+    bottom=2.5cm,
+    left=2.5cm,
+    right=2.5cm
+]{geometry}
+
+% =========================================================
+% 字体、段落与行距
+% =========================================================
+\usepackage{setspace}
+\setstretch{1.5}              % 正文 1.5 倍行距
+\setlength{\parindent}{2em}   % 首行缩进 2 个汉字
+\setlength{\parskip}{0pt}     % 段前段后不额外空行
+
+% =========================================================
+% 常用宏包
+% =========================================================
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{longtable}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+
+% =========================================================
+% 超链接设置
+% =========================================================
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=black
+}
+
+% =========================================================
+% 标题格式设置
+% =========================================================
+\ctexset{
+    section = {
+        format = \zihao{-3}\heiti\bfseries,
+        name = {},
+        number = \arabic{section},
+        aftername = \quad,
+        beforeskip = 18pt,
+        afterskip = 12pt
+    },
+    subsection = {
+        format = \zihao{4}\heiti\bfseries,
+        name = {},
+        number = \arabic{section}.\arabic{subsection},
+        aftername = \quad,
+        beforeskip = 14pt,
+        afterskip = 8pt
+    },
+    subsubsection = {
+        format = \zihao{-4}\heiti\bfseries,
+        name = {},
+        number = \arabic{section}.\arabic{subsection}.\arabic{subsubsection},
+        aftername = \quad,
+        beforeskip = 10pt,
+        afterskip = 6pt
+    }
+}
+
+% =========================================================
+% 图表格式
+% =========================================================
+\captionsetup{
+    font=small,
+    labelfont=bf,
+    labelsep=quad
+}
+
+\renewcommand{\tablename}{表}
+\renewcommand{\figurename}{图}
+
+% =========================================================
+% 摘要标题设置
+% =========================================================
+\renewcommand{\abstractname}{摘要}
+
+% =========================================================
+% 页眉页脚
+% =========================================================
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+% =========================================================
+% 补充材料标题
+% =========================================================
+\title{
+    \zihao{2}\heiti 补充材料
+}
+
+\author{}
+\date{}
+
+% =========================================================
+% 补充材料图表编号
+% =========================================================
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+
+% =========================================================
+% 正文开始
+% =========================================================
+\begin{document}
+
+\maketitle
+
+\section{恢复时长预测的误差分布}
+
+图~\ref{fig:supp-predictions} 按事件比较锁定的 DSAR 和随机森林在 2025 年的预测误差。DSAR 的绝对误差中位数较低，个别事件的误差则较大。分组残差以各事件的恢复记录为参照，右删失组统一以 24 小时为参照。
+
+\begin{figure}[H]
+\centering
+\includegraphics{build/supplementary/figS1_dsar_errors.pdf}
+\caption{2025 年留出样本的预测误差分布。（a）DSAR 和随机森林在同一批 109 个事件上的绝对误差经验累积分布。（b，c）预测值减记录值在未删失和右删失事件中的分布。点为事件，水平方向的轻微错位仅用于减少遮挡。箱体显示第 25 至第 75 百分位，箱内横线为中位数，须延伸至距箱体边缘 1.5 倍四分位距以内的最远观测。虚线表示零残差。}
+\label{fig:supp-predictions}
+\end{figure}
+
+\section{气候背景与恢复时长}
+
+表~\ref{tab:supp-groups} 给出三种气候背景的样本构成及未调整组间对比。表~\ref{tab:supp-adjusted} 展示纳入事件特征后的描述性条件回归。组间原始均值差应结合各组的删失比例和六个平衡区的覆盖范围解读。
+
+\begin{table}[H]
+\centering
+\caption{恢复时长的分组摘要与原始组间差异}
+\label{tab:supp-groups}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\par\smallskip
+\noindent\textbf{A\quad 按气候背景分组}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.11\linewidth}>{\centering\arraybackslash}p{0.08\linewidth}>{\centering\arraybackslash}p{0.075\linewidth}>{\centering\arraybackslash}p{0.1\linewidth}>{\centering\arraybackslash}p{0.1\linewidth}>{\centering\arraybackslash}p{0.1\linewidth}>{\centering\arraybackslash}p{0.105\linewidth}>{\centering\arraybackslash}p{0.11\linewidth}>{\centering\arraybackslash}p{0.105\linewidth}@{}}
+\toprule
+气候组 & 事件数 & 区数 & \shortstack{恢复\\均值} & \shortstack{恢复\\中位数} & \shortstack{恢复\\SD} & 删失率（\%） & \shortstack{事件持续\\均值} & \shortstack{源一致性\\均值} \\
+\midrule
+干燥 & 131 & 2 & 14.870 & 17 & 9.565 & 43.5 & 10.298 & 0.625 \\
+过渡 & 120 & 2 & 13.300 & 12 & 9.869 & 40.0 & 10.967 & 0.663 \\
+湿润 & 107 & 2 & 11.308 & 7 & 9.966 & 31.8 & 8.308 & 0.554 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{B\quad 干燥组减湿润组的均值差}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.13\linewidth}>{\centering\arraybackslash}p{.072\linewidth}>{\centering\arraybackslash}p{.072\linewidth}>{\centering\arraybackslash}p{.094\linewidth}>{\centering\arraybackslash}p{.094\linewidth}>{\centering\arraybackslash}p{.067\linewidth}>{\centering\arraybackslash}p{.15\linewidth}>{\centering\arraybackslash}p{.096\linewidth}>{\centering\arraybackslash}p{.085\linewidth}@{}}
+\toprule
+样本 & \shortstack{干燥组\\$n$} & \shortstack{湿润组\\$n$} & \shortstack{干燥组\\恢复均值} & \shortstack{湿润组\\恢复均值} & 均值差 & 95\% CI & \shortstack{置换检验\\$p$} & \shortstack{秩检验\\$p$} \\
+\midrule
+全样本 & 131 & 107 & 14.870 & 11.308 & 3.562 & \([1.068,\,6.046]\) & 0.00535 & 0.00811 \\
+未删失事件 & 74 & 73 & 7.838 & 5.397 & 2.441 & \([0.336,\,4.503]\) & 0.0221 & 0.0359 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+恢复时长及持续时间均以小时为单位。组均值对事件等权，观察上限为 24 小时。B 的区间按气候组分层重抽样 10\,000 次，两项检验均为双侧。
+\end{minipage}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{恢复时长的描述性条件回归}
+\label{tab:supp-adjusted}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\centering\arraybackslash}p{0.13\linewidth}>{\centering\arraybackslash}p{0.15\linewidth}>{\centering\arraybackslash}p{0.21\linewidth}>{\centering\arraybackslash}p{0.115\linewidth}@{}}
+\toprule
+回归项 & 系数 & HC3 SE & 95\% CI & $p$ \\
+\midrule
+截距 & 5.038 & 5.630 & \([-5.997,\,16.074]\) & 0.371 \\
+过渡组 & -0.236 & 1.458 & \([-3.094,\,2.623]\) & 0.872 \\
+湿润组 & -0.710 & 1.887 & \([-4.409,\,2.988]\) & 0.707 \\
+事件持续时间 & 0.099 & 0.086 & \([-0.069,\,0.267]\) & 0.248 \\
+峰值负荷异常 & 35.207 & 5.062 & \([25.285,\,45.129]\) & \(3.53\times10^{-12}\) \\
+事件内最高湿球温度 & 0.228 & 0.277 & \([-0.315,\,0.770]\) & 0.411 \\
+事件前负荷斜率 & 87.658 & 41.421 & \([6.475,\,168.841]\) & 0.0343 \\
+源一致性 & -3.690 & 2.536 & \([-8.661,\,1.281]\) & 0.146 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+干燥组为参照。样本包含六个平衡区的 358 个事件，$R^2=0.282$。HC3 SE 为异方差稳健标准误。峰值负荷异常以相对基线的比例计。
+\end{minipage}
+\end{table}
+
+图~\ref{fig:supp-robustness} 和表~\ref{tab:supp-checks}A 展示三个改变样本、恢复定义或暴露定义的比较。NASA POWER（n.d.）提供主气象测量，GHCNh（Menne 等，2024）提供独立站点观测。图~\ref{fig:supp-validation} 和表~\ref{tab:supp-checks}B--C 将站点检查与时间和留一平衡区检查并列呈现。窗口确认仍使用原事件的负荷恢复记录。站点重建另外确定事件窗口，沿用相同的负荷资料和气候背景分组。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.84\linewidth]{build/rq2_robustness_zh.pdf}
+\caption{不同样本和定义下的干湿组恢复时长差。自上而下为未删失事件（总 $n=219$）、基线带放宽至 $\pm10\%$ 且连续 2 小时回归（$n=358$），以及用 NASA 湿球温度第 90 百分位单独定义事件（$n=765$）。点为干燥组减湿润组的均值差，横线为组内事件 bootstrap 95\% CI。$p$ 值来自单侧 Mann--Whitney 检验。各组样本量见表~\ref{tab:supp-checks}A。}
+\label{fig:supp-robustness}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\linewidth]{build/rq2_validation_zh.pdf}
+\caption{气象测量、2025 年和留一平衡区检查。点为干燥组减湿润组的平均恢复时长差，横线为组内事件 bootstrap 95\% CI。橙色包括 2025 年方向检查、站点重建、原窗口内站点联合阈值确认和两类源一致性层。灰色为逐一排除一个平衡区的检查。剔除 NYIS 后点估计反向。对应样本量和单侧 Mann--Whitney $p$ 值见表~\ref{tab:supp-checks}B--C。}
+\label{fig:supp-validation}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{恢复差异的稳健性、气象测量与留一检查}
+\label{tab:supp-checks}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\par\smallskip
+\noindent\textbf{A\quad 稳健性设定}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.18\linewidth}>{\centering\arraybackslash}p{.05\linewidth}>{\centering\arraybackslash}p{.07\linewidth}>{\centering\arraybackslash}p{.07\linewidth}>{\centering\arraybackslash}p{.084\linewidth}>{\centering\arraybackslash}p{.084\linewidth}>{\centering\arraybackslash}p{.07\linewidth}>{\centering\arraybackslash}p{.15\linewidth}>{\centering\arraybackslash}p{.101\linewidth}>{\centering\arraybackslash}p{.052\linewidth}@{}}
+\toprule
+设定 & 总 $n$ & \shortstack{干燥组\\$n$} & \shortstack{湿润组\\$n$} & \shortstack{干燥组\\均值} & \shortstack{湿润组\\均值} & 均值差 & 95\% CI & 单侧 $p$ & 方向 \\
+\midrule
+仅未删失事件 & 219 & 74 & 73 & 7.838 & 5.397 & 2.441 & \([0.309,\,4.522]\) & 0.0179 & 同向 \\
+$\pm10\%$、连续 2 小时 & 358 & 131 & 107 & 9.267 & 5.065 & 4.202 & \([1.867,\,6.409]\) & \(2.69\times10^{-5}\) & 同向 \\
+仅 NASA 湿球 $q_{90}$ & 765 & 260 & 286 & 13.869 & 11.073 & 2.796 & \([1.167,\,4.502]\) & 0.000315 & 同向 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{B\quad 气象测量与时间检查}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.18\linewidth}>{\centering\arraybackslash}p{.05\linewidth}>{\centering\arraybackslash}p{.07\linewidth}>{\centering\arraybackslash}p{.07\linewidth}>{\centering\arraybackslash}p{.084\linewidth}>{\centering\arraybackslash}p{.084\linewidth}>{\centering\arraybackslash}p{.07\linewidth}>{\centering\arraybackslash}p{.15\linewidth}>{\centering\arraybackslash}p{.101\linewidth}>{\centering\arraybackslash}p{.052\linewidth}@{}}
+\toprule
+设定 & 总 $n$ & \shortstack{干燥组\\$n$} & \shortstack{湿润组\\$n$} & \shortstack{干燥组\\均值} & \shortstack{湿润组\\均值} & 均值差 & 95\% CI & 单侧 $p$ & 方向 \\
+\midrule
+2025 年 & 109 & 26 & 54 & 12.577 & 11.741 & 0.836 & \([-4.068,\,5.432]\) & 0.426 & 同向 \\
+站点阈值重建 & 370 & 120 & 87 & 13.892 & 12.046 & 1.846 & \([-0.979,\,4.441]\) & 0.057 & 同向 \\
+站点联合阈值确认 & 174 & 54 & 30 & 17.611 & 10.100 & 7.511 & \([3.300,\,11.748]\) & 0.000192 & 同向 \\
+高源一致性层 & 179 & 60 & 45 & 15.167 & 10.600 & 4.567 & \([0.711,\,8.161]\) & 0.0173 & 同向 \\
+低源一致性层 & 179 & 71 & 62 & 14.620 & 11.823 & 2.797 & \([-0.427,\,6.232]\) & 0.0566 & 同向 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{C\quad 留一平衡区检查}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.18\linewidth}>{\centering\arraybackslash}p{.05\linewidth}>{\centering\arraybackslash}p{.07\linewidth}>{\centering\arraybackslash}p{.07\linewidth}>{\centering\arraybackslash}p{.084\linewidth}>{\centering\arraybackslash}p{.084\linewidth}>{\centering\arraybackslash}p{.07\linewidth}>{\centering\arraybackslash}p{.15\linewidth}>{\centering\arraybackslash}p{.101\linewidth}>{\centering\arraybackslash}p{.052\linewidth}@{}}
+\toprule
+设定 & 总 $n$ & \shortstack{干燥组\\$n$} & \shortstack{湿润组\\$n$} & \shortstack{干燥组\\均值} & \shortstack{湿润组\\均值} & 均值差 & 95\% CI & 单侧 $p$ & 方向 \\
+\midrule
+剔除 CISO & 305 & 78 & 107 & 18.731 & 11.308 & 7.422 & \([4.801,\,9.941]\) & \(3.54\times10^{-7}\) & 同向 \\
+剔除 ERCO & 334 & 131 & 83 & 14.870 & 12.458 & 2.412 & \([-0.321,\,5.018]\) & 0.0466 & 同向 \\
+剔除 MISO & 289 & 131 & 107 & 14.870 & 11.308 & 3.562 & \([0.983,\,6.045]\) & 0.00405 & 同向 \\
+剔除 NYIS & 280 & 53 & 107 & 9.189 & 11.308 & -2.120 & \([-5.086,\,0.871]\) & 0.896 & 反向 \\
+剔除 PJM & 307 & 131 & 107 & 14.870 & 11.308 & 3.562 & \([0.983,\,6.045]\) & 0.00405 & 同向 \\
+剔除 SWPP & 275 & 131 & 24 & 14.870 & 7.333 & 7.537 & \([3.753,\,11.120]\) & 0.000531 & 同向 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+干湿组按事件等权，均值和均值差均以小时计。总样本数可包含过渡组。区间按气候组内重抽样 3\,000 次，$p$ 值来自备择为干燥组较长的单侧 Mann--Whitney 检验。A 的判据为正向且 $p<0.05$，B 保留方向与检验值，C 用于判断是否依赖单个平衡区。站点确认要求至少一半的原事件窗口小时同时达到三个站点阈值。高、低源一致性按中位数 0.649 分层。
+\end{minipage}
+\end{table}
+
+\clearpage
+\section{恢复差异的形成机制}
+
+峰值负荷异常路径在主恢复及替代设定中较稳定，未删失样本的区间变宽。累计暴露的替代口径在两种重抽样下精度不同。图~\ref{fig:supp-mediation} 并列两类区间，表~\ref{tab:supp-mediation} 给出完整路径统计量。
+
+\begin{figure}[H]
+\centering
+\includegraphics{build/supplementary/figS4_mediation_intervals.pdf}
+\caption{峰值负荷异常、事件持续时间和累计湿球超阈值暴露的间接路径估计。每行两个点对应同一个估计。圆点和实线对应按事件重抽样 3\,000 次的 95\% CI，空心方点和虚线对应固定平衡区、区内分层事件重抽样 1\,000 次的 95\% CI。每个规格列出干湿两组的合并样本量。}
+\label{fig:supp-mediation}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{峰值异常、持续时间和累计湿球暴露的统计路径}
+\label{tab:supp-mediation}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\par\smallskip
+\noindent\textbf{A\quad 间接路径的两类区间}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.285\linewidth}>{\centering\arraybackslash}p{0.07\linewidth}>{\centering\arraybackslash}p{0.1\linewidth}>{\centering\arraybackslash}p{0.19\linewidth}>{\centering\arraybackslash}p{0.19\linewidth}>{\centering\arraybackslash}p{0.095\linewidth}@{}}
+\toprule
+路径与规格 & $n$ & 间接路径 & \shortstack{事件重抽样\\95\% CI} & \shortstack{平衡区内分层\\95\% CI} & 判断 \\
+\midrule
+峰值异常，主口径 & 238 & 7.324 & \([4.336,\,10.330]\) & \([4.416,\,10.678]\) & 支持 \\
+峰值异常，替代恢复 & 238 & 9.315 & \([6.050,\,12.395]\) & \([6.118,\,12.364]\) & 支持 \\
+峰值异常，对数变换 & 238 & 6.716 & \([3.583,\,9.984]\) & \([3.816,\,9.619]\) & 支持 \\
+峰值异常，仅未删失 & 147 & 1.829 & \([-0.494,\,4.366]\) & \([-0.478,\,4.296]\) & 精度不足 \\
+持续时间，主口径 & 238 & 1.539 & \([0.102,\,3.189]\) & \([0.187,\,3.076]\) & 初步支持 \\
+持续时间，替代恢复 & 238 & 1.865 & \([0.589,\,3.067]\) & \([0.598,\,3.048]\) & 初步支持 \\
+持续时间，仅未删失 & 147 & 0.295 & \([-0.956,\,1.919]\) & \([-0.783,\,2.077]\) & 未获支持 \\
+累计湿球暴露，主口径 & 238 & 1.131 & \([-1.460,\,3.626]\) & \([-1.301,\,3.571]\) & 未获支持 \\
+累计湿球暴露，替代恢复 & 238 & 2.263 & \([-0.152,\,4.347]\) & \([0.035,\,4.420]\) & 不能确认 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{B\quad 路径组成的点估计}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\centering\arraybackslash}p{0.08\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}@{}}
+\toprule
+路径与规格 & $n$ & $a$ & $b$ & $ab$ & 气候直接项 \\
+\midrule
+峰值异常，主口径 & 238 & 0.282 & 26.001 & 7.324 & 0.134 \\
+峰值异常，仅未删失 & 147 & 0.118 & 15.533 & 1.829 & 1.463 \\
+峰值异常，替代恢复 & 238 & 0.282 & 33.067 & 9.315 & -0.032 \\
+峰值异常，对数变换 & 238 & 0.238 & 28.188 & 6.716 & 0.637 \\
+持续时间，主口径 & 238 & 5.686 & 0.271 & 1.539 & 0.134 \\
+累计湿球暴露，主口径 & 238 & 35.504 & 0.032 & 1.131 & 0.440 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+各规格覆盖干湿两组的四个平衡区。间接路径和气候直接项以小时计。$a$ 为气候组与中间变量的系数，$b$ 为该中间变量与恢复时间的条件回归系数，单位随中间变量而变。两类区间分别来自 3\,000 次事件重抽样和 1\,000 次平衡区内分层事件重抽样。峰值异常路径和持续暴露路径的研究意义界限分别为 2 小时和 1 小时。
+\end{minipage}
+\end{table}
+
+图~\ref{fig:supp-interactions} 比较同单位的恢复交互。表~\ref{tab:supp-interactions} 同时列出峰值方程、连续气候背景、留一平衡区和事件前负荷压力的检验。源错配的竞争解释沿用图~\ref{fig:supp-validation} 的测量核查。美国能源信息署（n.d.）Form 930 的供需辅助字段检验见表~\ref{tab:supp-supply}，该表分别列出组间诊断量和恢复时间回归。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\linewidth]{build/rq3_interaction_zh.pdf}
+\caption{气候背景与湿球强度在恢复方程中的交互。点为干燥组相对湿润组的斜率差，横线为 HC3 95\% CI。第一行为 NASA 主模型（$n=238$），第二行用负荷峰时的 GHCNh 站点观测替代暴露测量（$n=235$）。末四行是逐一排除干湿组平衡区的估计，样本量分别为 185、214、160 和 155。五个核心交互的 Holm 校正结果见表~\ref{tab:supp-interactions}A，留一结果见 B。}
+\label{fig:supp-interactions}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{湿热强度交互与事件前压力代理}
+\label{tab:supp-interactions}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\par\smallskip
+\noindent\textbf{A\quad 核心交互}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.211\linewidth}>{\centering\arraybackslash}p{0.107\linewidth}>{\centering\arraybackslash}p{0.055\linewidth}>{\centering\arraybackslash}p{0.1\linewidth}>{\centering\arraybackslash}p{0.184\linewidth}>{\centering\arraybackslash}p{0.103\linewidth}>{\centering\arraybackslash}p{0.105\linewidth}@{}}
+\toprule
+设定 & 单位 & $n$ & 系数 & HC3 95\% CI & $p$ & Holm $p$ \\
+\midrule
+恢复方程，NASA 峰值 & 小时/摄氏度 & 238 & 2.666 & \([0.734,\,4.599]\) & 0.00685 & 0.0222 \\
+峰值异常方程 & 比例/摄氏度 & 238 & 0.02989 & \([0.00877,\,0.05101]\) & 0.00554 & 0.0222 \\
+长期湿球均值 & 小时 & 238 & -2.030 & \([-3.733,\,-0.327]\) & 0.0195 & 0.0277 \\
+长期湿球第 90 百分位 & 小时 & 238 & -2.231 & \([-4.007,\,-0.454]\) & 0.0138 & 0.0277 \\
+恢复方程，站点替代 & 小时/摄氏度 & 235 & 2.496 & \([1.199,\,3.792]\) & 0.000162 & 0.000808 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{B\quad 逐一排除平衡区}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.245\linewidth}>{\centering\arraybackslash}p{0.1\linewidth}>{\centering\arraybackslash}p{0.14\linewidth}>{\centering\arraybackslash}p{0.22\linewidth}>{\centering\arraybackslash}p{0.14\linewidth}@{}}
+\toprule
+设定 & $n$ & 系数 & HC3 95\% CI & $p$ \\
+\midrule
+剔除 CISO & 185 & 1.684 & \([-0.326,\,3.694]\) & 0.101 \\
+剔除 ERCO & 214 & 3.337 & \([1.323,\,5.352]\) & 0.00117 \\
+剔除 NYIS & 160 & 3.795 & \([0.785,\,6.805]\) & 0.0135 \\
+剔除 SWPP & 155 & 5.350 & \([-0.674,\,11.374]\) & 0.0817 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{C\quad 事件前负荷压力代理}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.225\linewidth}>{\centering\arraybackslash}p{0.07\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}>{\centering\arraybackslash}p{0.245\linewidth}>{\centering\arraybackslash}p{0.12\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}@{}}
+\toprule
+变量 & $n$ & 干湿组差 & HC3 95\% CI & $p$ & \shortstack{等效范围\\半宽} \\
+\midrule
+事件前负荷斜率 & 238 & -0.000715 & \([-0.003696,\,0.002265]\) & 0.638 & 0.002705 \\
+事件前负荷波动 & 238 & -0.002688 & \([-0.007060,\,0.001683]\) & 0.228 & 0.004367 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+A、C 覆盖四个平衡区。A 的连续气候背景和湿球强度同时标准化，两项连续背景的系数以小时计。B 的单位为小时/摄氏度，每次覆盖三个平衡区，$p$ 值未纳入 Holm 校正。C 的等效范围以零为中心，半宽为该变量在干湿两组合并样本中标准差的四分之一。交互与压力代理的已报告统计量为系数、区间和 $p$ 值。
+\end{minipage}
+\end{table}
+
+\clearpage
+\begingroup\small\setstretch{1.08}\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.13}
+\setlength{\LTcapwidth}{\linewidth}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.313\linewidth}>{\centering\arraybackslash}p{.075\linewidth}>{\centering\arraybackslash}p{.093\linewidth}>{\centering\arraybackslash}p{.127\linewidth}>{\centering\arraybackslash}p{.113\linewidth}>{\centering\arraybackslash}p{.111\linewidth}>{\centering\arraybackslash}p{.105\linewidth}@{}}
+\caption{EIA 供需记录诊断的组间比较与恢复时长回归}\label{tab:supp-supply} \\
+\endfirsthead
+\multicolumn{7}{@{}l}{表~\thetable\quad EIA 供需记录诊断（续）} \\
+回归项 & 系数 & HC3 SE & $p$ & \multicolumn{2}{c}{95\% CI} &  \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\toprule
+\multicolumn{7}{@{}l}{\textbf{A\quad 诊断量的组间比较}} \\*
+指标 & \shortstack{干燥组\\$n$} & \shortstack{湿润组\\$n$} & \shortstack{干燥组\\均值\\（中位数）} & \shortstack{湿润组\\均值\\（中位数）} & 干湿组差 & 双侧 $p$ \\
+\midrule
+峰时绝对预测误差（MWh） & 131 & 107 & \shortstack{1147.25\\(763.00)} & \shortstack{2033.45\\(1865.00)} & -886.20 & \(1.81\times10^{-8}\) \\
+峰时绝对预测误差率（\%） & 131 & 107 & \shortstack{4.41\\(3.09)} & \shortstack{5.42\\(4.10)} & -1.01 & 0.0495 \\
+峰时绝对供需残差（MWh） & 129 & 107 & \shortstack{460.07\\(0.00)} & \shortstack{132.95\\(0.00)} & 327.12 & 0.00985 \\
+峰时绝对供需残差率（\%） & 129 & 107 & \shortstack{1.75\\(0.00)} & \shortstack{0.36\\(0.00)} & 1.38 & 0.0094 \\
+事件内平均预测误差（MWh） & 131 & 107 & \shortstack{492.35\\(533.33)} & \shortstack{-1613.71\\(-1427.83)} & 2106.06 & \(2.14\times10^{-16}\) \\
+事件内平均绝对预测误差（MWh） & 131 & 107 & \shortstack{893.47\\(818.17)} & \shortstack{2209.52\\(1798.38)} & -1316.05 & \(6.43\times10^{-13}\) \\
+事件内平均绝对预测误差率（\%） & 131 & 107 & \shortstack{3.59\\(3.53)} & \shortstack{5.85\\(4.41)} & -2.25 & 0.00968 \\
+事件内平均绝对供需残差（MWh） & 129 & 107 & \shortstack{420.46\\(0.00)} & \shortstack{104.03\\(0.50)} & 316.42 & 0.17 \\
+事件内平均绝对供需残差率（\%） & 129 & 107 & \shortstack{1.65\\(0.00)} & \shortstack{0.29\\(0.00107)} & 1.36 & 0.17 \\
+峰后 6 小时平均绝对预测误差率（\%） & 131 & 107 & \shortstack{4.61\\(3.28)} & \shortstack{5.89\\(3.67)} & -1.28 & 0.149 \\
+峰后 6 小时平均绝对供需残差率（\%） & 129 & 107 & \shortstack{1.08\\(0.00)} & \shortstack{0.30\\(0.00090)} & 0.78 & 0.223 \\
+事件内最大主辅负荷差（MWh） & 131 & 107 & \shortstack{0.00\\(0.00)} & \shortstack{0.00\\(0.00)} & 0.00 & 1 \\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{B\quad 恢复时长的条件回归}} \\*
+回归项 & 系数 & HC3 SE & $p$ & \multicolumn{2}{c}{95\% CI} &  \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{峰时诊断量（$n=356$，$R^2=0.274$）}} \\*
+截距 & 7.733 & 1.864 & \(3.36\times10^{-5}\) & \multicolumn{2}{c}{\([4.079,\,11.387]\)} &  \\
+湿润组 & 0.640 & 1.418 & 0.652 & \multicolumn{2}{c}{\([-2.139,\,3.420]\)} &  \\
+过渡组 & 0.144 & 1.076 & 0.894 & \multicolumn{2}{c}{\([-1.965,\,2.253]\)} &  \\
+2023 年 & 0.054 & 1.452 & 0.97 & \multicolumn{2}{c}{\([-2.791,\,2.900]\)} &  \\
+2024 年 & 0.246 & 1.301 & 0.85 & \multicolumn{2}{c}{\([-2.304,\,2.796]\)} &  \\
+2025 年 & -0.803 & 1.353 & 0.553 & \multicolumn{2}{c}{\([-3.454,\,1.848]\)} &  \\
+峰值负荷异常 & 38.703 & 4.281 & \(1.55\times10^{-19}\) & \multicolumn{2}{c}{\([30.313,\,47.093]\)} &  \\
+峰时绝对预测误差率 & 0.013 & 0.141 & 0.927 & \multicolumn{2}{c}{\([-0.263,\,0.288]\)} &  \\
+峰时绝对供需残差率 & -0.316 & 0.224 & 0.158 & \multicolumn{2}{c}{\([-0.754,\,0.123]\)} &  \\
+事件持续时间 & 0.130 & 0.081 & 0.111 & \multicolumn{2}{c}{\([-0.030,\,0.289]\)} &  \\
+\addlinespace[0.5em]
+\multicolumn{7}{@{}l}{\textit{事件内诊断量（$n=356$，$R^2=0.279$）}} \\*
+截距 & 6.802 & 1.873 & 0.000282 & \multicolumn{2}{c}{\([3.130,\,10.474]\)} &  \\
+湿润组 & 0.048 & 1.521 & 0.975 & \multicolumn{2}{c}{\([-2.932,\,3.029]\)} &  \\
+过渡组 & 0.139 & 1.067 & 0.897 & \multicolumn{2}{c}{\([-1.952,\,2.230]\)} &  \\
+2023 年 & -0.117 & 1.469 & 0.937 & \multicolumn{2}{c}{\([-2.996,\,2.763]\)} &  \\
+2024 年 & 0.371 & 1.304 & 0.776 & \multicolumn{2}{c}{\([-2.184,\,2.927]\)} &  \\
+2025 年 & -1.536 & 1.362 & 0.259 & \multicolumn{2}{c}{\([-4.205,\,1.133]\)} &  \\
+峰值负荷异常 & 38.422 & 4.398 & \(2.41\times10^{-18}\) & \multicolumn{2}{c}{\([29.802,\,47.042]\)} &  \\
+事件内平均绝对预测误差率 & 0.333 & 0.181 & 0.0665 & \multicolumn{2}{c}{\([-0.023,\,0.688]\)} &  \\
+事件内平均绝对供需残差率 & -0.336 & 0.304 & 0.269 & \multicolumn{2}{c}{\([-0.933,\,0.260]\)} &  \\
+事件持续时间 & 0.131 & 0.080 & 0.1 & \multicolumn{2}{c}{\([-0.025,\,0.288]\)} &  \\
+\addlinespace[0.5em]
+\multicolumn{7}{@{}l}{\textit{峰后 6 小时诊断量（$n=356$，$R^2=0.283$）}} \\*
+截距 & 5.921 & 1.772 & 0.000833 & \multicolumn{2}{c}{\([2.448,\,9.394]\)} &  \\
+湿润组 & 0.940 & 1.419 & 0.508 & \multicolumn{2}{c}{\([-1.841,\,3.720]\)} &  \\
+过渡组 & 0.653 & 1.074 & 0.543 & \multicolumn{2}{c}{\([-1.451,\,2.758]\)} &  \\
+2023 年 & 0.020 & 1.446 & 0.989 & \multicolumn{2}{c}{\([-2.814,\,2.854]\)} &  \\
+2024 年 & 0.351 & 1.293 & 0.786 & \multicolumn{2}{c}{\([-2.184,\,2.886]\)} &  \\
+2025 年 & -1.906 & 1.372 & 0.165 & \multicolumn{2}{c}{\([-4.594,\,0.782]\)} &  \\
+峰值负荷异常 & 40.658 & 4.202 & \(3.82\times10^{-22}\) & \multicolumn{2}{c}{\([32.422,\,48.894]\)} &  \\
+峰后平均绝对预测误差率 & 0.318 & 0.134 & 0.0179 & \multicolumn{2}{c}{\([0.055,\,0.582]\)} &  \\
+峰后平均绝对供需残差率 & -0.342 & 0.367 & 0.351 & \multicolumn{2}{c}{\([-1.062,\,0.377]\)} &  \\
+事件持续时间 & 0.145 & 0.080 & 0.0692 & \multicolumn{2}{c}{\([-0.011,\,0.301]\)} &  \\
+\addlinespace[0.5em]
+\multicolumn{7}{@{}l}{\textit{峰时诊断量及平衡区固定效应（$n=356$，$R^2=0.285$）}} \\*
+截距 & 8.272 & 2.562 & 0.00124 & \multicolumn{2}{c}{\([3.251,\,13.293]\)} &  \\
+平衡区 ERCO & -3.125 & 3.352 & 0.351 & \multicolumn{2}{c}{\([-9.694,\,3.444]\)} &  \\
+平衡区 MISO & 0.230 & 2.008 & 0.909 & \multicolumn{2}{c}{\([-3.705,\,4.165]\)} &  \\
+平衡区 NYIS & -0.012 & 2.475 & 0.996 & \multicolumn{2}{c}{\([-4.863,\,4.840]\)} &  \\
+平衡区 PJM & -0.230 & 2.265 & 0.919 & \multicolumn{2}{c}{\([-4.670,\,4.209]\)} &  \\
+平衡区 SWPP & 1.567 & 2.356 & 0.506 & \multicolumn{2}{c}{\([-3.051,\,6.186]\)} &  \\
+2023 年 & -0.121 & 1.485 & 0.935 & \multicolumn{2}{c}{\([-3.032,\,2.791]\)} &  \\
+2024 年 & 0.623 & 1.420 & 0.661 & \multicolumn{2}{c}{\([-2.161,\,3.407]\)} &  \\
+2025 年 & -0.707 & 1.437 & 0.623 & \multicolumn{2}{c}{\([-3.523,\,2.110]\)} &  \\
+峰值负荷异常 & 37.979 & 4.641 & \(2.77\times10^{-16}\) & \multicolumn{2}{c}{\([28.882,\,47.075]\)} &  \\
+峰时绝对预测误差率 & -0.044 & 0.150 & 0.771 & \multicolumn{2}{c}{\([-0.337,\,0.250]\)} &  \\
+峰时绝对供需残差率 & -0.324 & 0.315 & 0.304 & \multicolumn{2}{c}{\([-0.941,\,0.294]\)} &  \\
+事件持续时间 & 0.110 & 0.083 & 0.185 & \multicolumn{2}{c}{\([-0.052,\,0.272]\)} &  \\
+\end{longtable}
+\noindent\footnotesize{}预测误差以实际需求减去日前预测表示，供需残差为净发电减去实际需求和总净互联交换量。各比率以实际需求归一化。A 的 $p$ 值来自双侧 Mann--Whitney 检验。B 的估计样本包括六个平衡区的 356 个有效事件。气候项以干燥组为参照，平衡区固定效应规格以 CISO 为参照，年份指示项以 2022 年为参照。
+\par\endgroup
+
+\clearpage
+\section{湿热强度与峰后天气缓解}
+
+表~\ref{tab:supp-mitigation}A 和 B 分别给出峰后湿热缓解和较低湿热冲击剂量的检验。两种指标的四分位对比方向不同，图注分别给出其含义。表~\ref{tab:supp-mitigation}C 报告风速和降水诊断。数据中缺少需求响应和预冷干预观测，这两个候选机制尚无法估计。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.84\linewidth]{build/rq4_dose_zh.pdf}
+\caption{从低至高湿热冲击剂量时的恢复差变化。令 $\Delta$ 表示干燥组减湿润组的恢复时长差。点为湿球超阈值强度的 $\Delta(q_{75})-\Delta(q_{25})$，横线为事件 bootstrap 95\% CI。四分位数按各估计样本计算。NASA 各设定包含 238 个事件，GHCNh 设定包含 235 个事件。正值表示高剂量对应较大的干湿组恢复差。}
+\label{fig:supp-dose}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics{build/supplementary/figS7_relief_bound.pdf}
+\caption{峰后湿球下降与干湿组恢复差的缩小量。点为低缓解水平时的组差减去高缓解水平时的组差，即 $\Delta(q_{25})-\Delta(q_{75})$，正值表示高缓解水平对应较小差距。实竖线为零，虚竖线为 0.890 小时的主要缓解界限。横线为事件 bootstrap 95\% CI，NASA 三个主窗口重抽样 3\,000 次，站点和替代恢复检查各重抽样 1\,200 次。各行事件数标于右侧。}
+\label{fig:supp-relief}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{湿球缓解与暴露剂量检验}
+\label{tab:supp-mitigation}
+\small
+\setstretch{1.12}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\par\smallskip
+\noindent\textbf{A\quad 峰后湿球下降}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.179\linewidth}>{\centering\arraybackslash}p{0.061\linewidth}>{\centering\arraybackslash}p{0.08\linewidth}>{\centering\arraybackslash}p{0.157\linewidth}>{\centering\arraybackslash}p{0.09\linewidth}>{\centering\arraybackslash}p{0.091\linewidth}>{\centering\arraybackslash}p{0.174\linewidth}>{\centering\arraybackslash}p{0.075\linewidth}@{}}
+\toprule
+规格 & $n$ & 交互项 & HC3 95\% CI & $p$ & 缩小量 & 缩小量 95\% CI & 主要缓解 \\
+\midrule
+NASA 3 小时 & 238 & 2.706 & \([0.091,\,5.321]\) & 0.0425 & -3.686 & \([-7.276,\,-0.167]\) & 排除 \\
+NASA 6 小时 & 238 & 2.221 & \([0.361,\,4.081]\) & 0.0193 & -4.083 & \([-7.453,\,-0.571]\) & 排除 \\
+NASA 12 小时 & 238 & 1.374 & \([-0.177,\,2.926]\) & 0.0826 & -2.991 & \([-6.446,\,0.562]\) & 排除 \\
+站点 6 小时 & 235 & 0.534 & \([-1.999,\,3.067]\) & 0.679 & -0.594 & \([-3.338,\,1.827]\) & 未排除 \\
+NASA 6 小时，替代恢复 & 238 & 0.317 & \([-0.990,\,1.625]\) & 0.634 & -0.583 & \([-2.949,\,2.001]\) & 未排除 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{B\quad 湿球超阈值剂量}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.175\linewidth}>{\centering\arraybackslash}p{.048\linewidth}>{\centering\arraybackslash}p{.067\linewidth}>{\centering\arraybackslash}p{.147\linewidth}>{\centering\arraybackslash}p{.092\linewidth}>{\centering\arraybackslash}p{.047\linewidth}>{\centering\arraybackslash}p{.047\linewidth}>{\centering\arraybackslash}p{.084\linewidth}>{\centering\arraybackslash}p{.153\linewidth}@{}}
+\toprule
+规格 & $n$ & 交互项 & HC3 95\% CI & $p$ & $q_{25}$ & $q_{75}$ & 组差变化 & 变化 95\% CI \\
+\midrule
+NASA 峰值 & 238 & 2.666 & \([0.734,\,4.599]\) & 0.00685 & 2.13 & 3.92 & 4.784 & \([1.224,\,8.309]\) \\
+NASA 峰值，替代恢复 & 238 & 1.975 & \([0.438,\,3.512]\) & 0.0118 & 2.13 & 3.92 & 3.544 & \([1.037,\,6.699]\) \\
+NASA 平均值 & 238 & 3.110 & \([0.674,\,5.545]\) & 0.0123 & 1.62 & 2.92 & 4.062 & \([0.859,\,6.938]\) \\
+NASA 平均值，替代恢复 & 238 & 2.316 & \([0.434,\,4.199]\) & 0.0159 & 1.62 & 2.92 & 3.025 & \([0.667,\,5.216]\) \\
+GHCNh 站点强度 & 235 & 2.496 & \([1.199,\,3.792]\) & 0.000162 & 0.08 & 3.64 & 8.893 & \([4.105,\,13.987]\) \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\noindent\textbf{C\quad 峰后 6 小时风速与降水诊断}\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}>{\centering\arraybackslash}p{0.2\linewidth}>{\centering\arraybackslash}p{0.125\linewidth}@{}}
+\toprule
+风速回归项 & 系数 & HC3 SE & 95\% CI & $p$ \\
+\midrule
+风速变化 & -1.633 & 1.024 & \([-3.640,\,0.374]\) & 0.111 \\
+湿润组 $\times$ 风速变化 & 1.466 & 1.418 & \([-1.313,\,4.245]\) & 0.301 \\
+过渡组 $\times$ 风速变化 & 1.204 & 1.340 & \([-1.422,\,3.830]\) & 0.369 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.155\linewidth}>{\centering\arraybackslash}p{0.12\linewidth}>{\centering\arraybackslash}p{0.075\linewidth}>{\centering\arraybackslash}p{0.132\linewidth}>{\centering\arraybackslash}p{0.11\linewidth}>{\centering\arraybackslash}p{0.135\linewidth}>{\centering\arraybackslash}p{0.11\linewidth}@{}}
+\toprule
+指标 & 样本 & $n$ & Pearson $r$ & $p$ & Spearman $r_s$ & $p$ \\
+\midrule
+风速变化 & 全样本 & 358 & -0.006 & 0.904 & -0.009 & 0.864 \\
+累计降水 & 全样本 & 358 & -0.046 & 0.389 & -0.030 & 0.573 \\
+风速变化 & 未删失 & 219 & -0.011 & 0.869 & 0.026 & 0.7 \\
+累计降水 & 未删失 & 219 & -0.001 & 0.99 & 0.043 & 0.527 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.97\linewidth}\footnotesize\raggedright
+A 的缩小量为低缓解水平的组差减高缓解水平的组差。区间上界低于 0.890 小时才排除主要缓解。B 的组差变化为高剂量组差减低剂量组差，各规格的剂量四分位数以摄氏度计。A、B 的交互项单位为小时/摄氏度，组差量单位为小时并使用事件 bootstrap 区间，样本覆盖四个干湿组平衡区。C 为探索性诊断，风速回归使用六个平衡区的 358 个事件，并纳入持续时间、峰值负荷异常、事件前负荷斜率、气候组和年份。
+\end{minipage}
+\end{table}
+
+\end{document}

@@ -1,0 +1,24 @@
+{
+  "events_path": "data/reference/utc/compound_humid_heat_events.csv",
+  "n_events": 358,
+  "climate_counts": {
+    "dry": 131,
+    "transition": 120,
+    "humid": 107
+  },
+  "primary_outcome": "recovery_hours, capped/right-censored at 24 hours",
+  "bootstrap": {
+    "n_resamples": 10000,
+    "seed": 20261130,
+    "interval": "percentile 95%",
+    "sampling": "within climate arm"
+  },
+  "permutation": {
+    "n_resamples": 20000,
+    "seed": 20261131,
+    "two_sided": true
+  },
+  "regression": "OLS with HC3 standard errors; descriptive conditional adjustment",
+  "prediction_source": null,
+  "model_contrast": null
+}

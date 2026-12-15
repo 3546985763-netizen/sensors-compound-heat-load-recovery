@@ -1,0 +1,13 @@
+{
+  "DSAR_validation_guard_failed": {
+    "full": 4.7106194496154785,
+    "best_comparator": 4.847270401576475,
+    "ablations": {
+      "no_source": 4.551165580749512,
+      "no_path": 4.785329341888428,
+      "no_interaction": 4.555632591247559
+    }
+  },
+  "stage": "2024 validation",
+  "test_evaluated": false
+}

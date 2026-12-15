@@ -1,0 +1,55 @@
+{
+  "url": "https://api.eia.gov/v2/electricity/rto/region-data/data/",
+  "types": [
+    "D",
+    "DF",
+    "NG",
+    "TI"
+  ],
+  "bas": [
+    "ERCO",
+    "MISO",
+    "PJM",
+    "CISO",
+    "SWPP",
+    "NYIS"
+  ],
+  "years": [
+    2022,
+    2025
+  ],
+  "workers": 6,
+  "rows_long": 840367,
+  "rows_wide": 210315,
+  "raw_files": [
+    "data/raw/eia930_aux/eia930_aux_CISO_2022.json",
+    "data/raw/eia930_aux/eia930_aux_CISO_2023.json",
+    "data/raw/eia930_aux/eia930_aux_CISO_2024.json",
+    "data/raw/eia930_aux/eia930_aux_CISO_2025.json",
+    "data/raw/eia930_aux/eia930_aux_ERCO_2022.json",
+    "data/raw/eia930_aux/eia930_aux_ERCO_2023.json",
+    "data/raw/eia930_aux/eia930_aux_ERCO_2024.json",
+    "data/raw/eia930_aux/eia930_aux_ERCO_2025.json",
+    "data/raw/eia930_aux/eia930_aux_MISO_2022.json",
+    "data/raw/eia930_aux/eia930_aux_MISO_2023.json",
+    "data/raw/eia930_aux/eia930_aux_MISO_2024.json",
+    "data/raw/eia930_aux/eia930_aux_MISO_2025.json",
+    "data/raw/eia930_aux/eia930_aux_NYIS_2022.json",
+    "data/raw/eia930_aux/eia930_aux_NYIS_2023.json",
+    "data/raw/eia930_aux/eia930_aux_NYIS_2024.json",
+    "data/raw/eia930_aux/eia930_aux_NYIS_2025.json",
+    "data/raw/eia930_aux/eia930_aux_PJM_2022.json",
+    "data/raw/eia930_aux/eia930_aux_PJM_2023.json",
+    "data/raw/eia930_aux/eia930_aux_PJM_2024.json",
+    "data/raw/eia930_aux/eia930_aux_PJM_2025.json",
+    "data/raw/eia930_aux/eia930_aux_SWPP_2022.json",
+    "data/raw/eia930_aux/eia930_aux_SWPP_2023.json",
+    "data/raw/eia930_aux/eia930_aux_SWPP_2024.json",
+    "data/raw/eia930_aux/eia930_aux_SWPP_2025.json",
+    "data/raw/eia930_aux/eia930_aux_type_codes.json"
+  ],
+  "facet_metadata": "data/raw/eia930_aux/eia930_aux_type_codes.json",
+  "processed_long": "data/reference/utc/eia930_aux_panel.csv",
+  "processed_wide": "data/reference/utc/eia930_aux_panel_wide.csv",
+  "dst_ambiguous_dropped": false
+}

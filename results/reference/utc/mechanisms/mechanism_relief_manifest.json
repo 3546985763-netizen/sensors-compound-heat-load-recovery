@@ -1,0 +1,10 @@
+{
+  "n_events": 238,
+  "windows": [
+    3,
+    6,
+    12
+  ],
+  "bootstrap_reps": 1200,
+  "interpretation": "positive gap_shrink means higher post-peak relief narrows dry-minus-humid recovery gap; interaction is moderation evidence, not causal intervention."
+}

@@ -1,0 +1,5 @@
+row_id,label,difference_h,ci_low_h,ci_high_h,n,p,status
+high_source_agreement,High source agreement,4.566666666666666,0.7109722222222216,8.16125,179,0.017324065351154255,difference retained
+ghcnh_window_confirmation,GHCNh window confirmation,7.511111111111111,3.299907407407408,11.748425925925925,174,0.0001922746412075605,difference retained
+low_source_agreement,Low source agreement,2.797137664697864,-0.42690822353475594,6.23176965015902,179,0.05657734698107445,precision limited
+ghcnh_station_only,GHCNh station-only,1.8456896551724142,-0.979058908045977,4.441465517241383,370,0.05696701133098267,precision limited

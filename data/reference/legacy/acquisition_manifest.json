@@ -1,0 +1,30 @@
+{
+  "download_date_utc": "2026-11-29T17:38:28.980827+00:00",
+  "years": [
+    2022,
+    2025
+  ],
+  "bas": [
+    "ERCO",
+    "MISO",
+    "PJM",
+    "CISO",
+    "SWPP",
+    "NYIS"
+  ],
+  "eia_api": "https://api.eia.gov/v2/electricity/rto/region-data/data/",
+  "nasa_api": "https://power.larc.nasa.gov/api/temporal/hourly/point",
+  "rows_eia": 210335,
+  "rows_weather": 210384,
+  "rows_joined": 210299,
+  "columns": [
+    "ba",
+    "period",
+    "load_mwh",
+    "respondent-name",
+    "T2M",
+    "RH2M",
+    "WS10M",
+    "PRECTOT"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source": "https://api.eia.gov/v2/electricity/rto/region-data/facet/type/?api_key=DEMO_KEY",
+  "retrieved_utc": "2026-11-30",
+  "response": {
+    "totalFacets": 4,
+    "facets": [
+      {"id": "DF", "name": "Day-ahead demand forecast"},
+      {"id": "TI", "name": "Total interchange"},
+      {"id": "NG", "name": "Net generation"},
+      {"id": "D", "name": "Demand"}
+    ]
+  },
+  "note": "Official EIA-930 type facet metadata; values are megawatthours in the hourly region-data endpoint."
+}

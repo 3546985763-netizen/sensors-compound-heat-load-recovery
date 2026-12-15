@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "n_frozen_events": 358,
+  "n_dry_humid_mechanism_events": 238,
+  "f1_robust_support": true,
+  "f2_robust_support": true,
+  "b3_scoped_equivalence_refutation": true,
+  "b4_robust_support": true,
+  "f3_cumulative_not_refuted": true,
+  "b1_b2_untestable": true,
+  "notes": "Assertions encode pre-specified effect bounds; ordinary p>0.05 is never used as refutation."
+}

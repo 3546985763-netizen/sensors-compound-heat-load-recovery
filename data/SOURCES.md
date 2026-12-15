@@ -1,0 +1,22 @@
+# Data sources and acquisition
+
+Dates below refer to the research snapshot, recorded as 30 November 2026 in Beijing time (the acquisition manifest records 29 November UTC). The frozen files feed the offline workflow. Live upstream files can be revised. Manifest timestamps from a new run record the preparation time, even when the cache is used.
+
+| Provider and coverage | Frozen path under `data/raw/` | Acquisition and attribution |
+| --- | --- | --- |
+| U.S. Energy Information Administration (EIA), Hourly Electric Grid Monitor, Form EIA-930 Open Data API v2, six BAs, 2022–2025 | `eia930_{BA}_{year}.json` (24) and `eia930_aux/eia930_aux_{BA}_{year}.json` (24) | `electricity/rto/region-data/data/`, `frequency=hourly`, `D` for actual demand and `D,DF,NG,TI` for the auxiliary data. The cached JSON contains the original API rows consolidated across pages. Register an API key for fresh retrieval. Credit U.S. Energy Information Administration and identify the dataset and date. [Form 930](https://www.eia.gov/electricity/930-content/about.html), [API registration and terms](https://www.eia.gov/opendata/register.php), [reuse policy](https://www.eia.gov/about/copyrights_reuse.php). |
+| NASA POWER Hourly Point API v2.10.5, six points, 2022–2025 | `nasa_power_{BA}_{year}.json` (24) | UTC, Sustainable Buildings community, `T2M,RH2M,WS10M,PRECTOTCORR`. [Hourly API](https://power.larc.nasa.gov/api/temporal/hourly/point). |
+| NASA POWER Daily Point API v2.10.5, same six points, 2001–2021 | `nasa_power_climate_{BA}_2001_2021.json` (6) | UTC, Sustainable Buildings community, `T2M,RH2M`. Data were obtained from NASA Langley Research Center’s POWER project, funded through NASA’s Earth Science Division. Include the service, version and access date in citations and see POWER's request for links to published work. [Daily API](https://power.larc.nasa.gov/api/temporal/daily/point), [referencing guide](https://power.larc.nasa.gov/docs/referencing/), [NASA catalog](https://data.nasa.gov/dataset/prediction-of-worldwide-energy-resources-power). |
+| NOAA NCEI GHCNh v1, six U.S. stations, 2022–2025 | `ghcnh/GHCNh_{station}_{year}.parquet` (24) | Annual station objects at `https://noaa-ghcnh-pds.s3.amazonaws.com/hourly/access/by-year/{year}/parquet/GHCNh_{station}_{year}.parquet`. Cite Menne et al., *Global Historical Climatology Network-Hourly (GHCNh), Version 1*, this six-station subset and date accessed. NCEI lists CC0-1.0 and 2023 in its recommended citation. The archived paper labels the same DOI as 2024. [DOI](https://doi.org/10.25921/jp3d-3v19), [NCEI metadata and terms](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc%3AC01688). |
+| HIFLD *Control Areas*, 25 February 2021 edition cited in the manuscript | Optional reader-supplied `hifld/control_areas.geojson` | The research copy had 71 polygon features. Its observed fields and checksum are in [the frozen inventory](reference/common/hifld_spatial_inventory.json). Use the feature service query with `where=1%3D1&outFields=*&f=geojson` or obtain the edition from the data provider. The public ArcGIS listing had empty terms and credits fields when checked, so redistribution terms for this copy are unconfirmed and it is outside the packaged snapshot. This affects the original spatial inspection only. Fixed point/station joins and all numeric outputs are independent of the polygon file. [Feature layer and query](https://services5.arcgis.com/HDRa0B57OVrv2E1q/arcgis/rest/services/Control_Areas/FeatureServer/0/query), [ArcGIS item](https://www.arcgis.com/home/item.html?id=7ccbdeab387949c1a1fabc83e1e474f6). |
+
+To recover missing EIA or NASA files, set `EIA_API_KEY` in the shell and use `python code/reproduce.py prepare --download-missing` from the repository root. GHCNh files are distributed with this package. If copies are missing, download the exact annual objects from the template URL and place them under `data/raw/ghcnh/` before running preparation. The HIFLD snapshot is optional and solely for map inspection.
+
+| BA | Tier | NASA longitude | NASA latitude | Fixed GHCNh station |
+| --- | --- | ---: | ---: | --- |
+| CISO | dry | -119.5 | 36.8 | USW00023174 (Los Angeles International) |
+| NYIS | dry | -74.5 | 42.8 | USW00014732 (LaGuardia) |
+| MISO | transition | -89.5 | 39.8 | USW00093819 (Indianapolis) |
+| PJM | transition | -77.5 | 39.0 | USW00013743 (Washington Reagan) |
+| SWPP | humid | -97.5 | 35.5 | USW00003947 (Kansas City International) |
+| ERCO | humid | -97.5 | 30.3 | USW00012960 (Houston Intercontinental) |

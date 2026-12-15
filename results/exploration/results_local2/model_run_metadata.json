@@ -1,0 +1,25 @@
+{
+  "input": "data/processed/eia_nasa_hourly_panel.csv",
+  "rows_hourly": 210173,
+  "rows_events": 358,
+  "split_sizes": {
+    "train": 159,
+    "validation": 90,
+    "test": 109
+  },
+  "selected_dsar_mode": "full",
+  "single_source_weather": true,
+  "event_definition": "Training-period BA-specific T2M q65 + RH2M q40 + wet-bulb q75, run >= 6 hours; recovery=first 3 hours in +/-5% calendar baseline, censor at 24 hours",
+  "baseline_methods": [
+    "seasonal_median",
+    "persistence",
+    "OLS",
+    "Ridge",
+    "RandomForest",
+    "GradientBoosting"
+  ],
+  "innovation": "Dynamic Source-Agreement Recovery (DSAR): lagged path baseline + nonlinear intensity-duration interactions + adaptive source-agreement blend",
+  "estimator_backend": "numpy_fallback (NumPy stump ensemble; use remote sklearn for the primary run)",
+  "min_duration": 6,
+  "max_recovery": 48
+}

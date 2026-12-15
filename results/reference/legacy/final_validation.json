@@ -1,0 +1,16 @@
+{
+  "required_files": 11,
+  "events": 358,
+  "ba_count": 6,
+  "validation_dsar_mae_h": 3.916226625442505,
+  "validation_best_classic_mae_h": 4.363572412164448,
+  "validation_best_ablation_mae_h": 3.950674057006836,
+  "primary_difference_h": 3.5618177926803174,
+  "primary_ci": [
+    1.0679763858172235,
+    6.046281301277021
+  ],
+  "primary_p": 0.0081096685599195,
+  "robustness_pass": 3,
+  "independent_selected_direction_pass": 3
+}

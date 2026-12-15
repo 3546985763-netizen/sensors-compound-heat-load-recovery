@@ -1,0 +1,20 @@
+{
+  "n_panel_rows": 210383,
+  "n_aux_rows": 210315,
+  "n_events_input": 358,
+  "n_events_output": 358,
+  "panel_aux_match_share": 0.9994010922935789,
+  "demand_load_abs_diff_max_mwh": 0.0,
+  "event_aux_peak_match_share": 1.0,
+  "event_aux_event_mean_match_share": 1.0,
+  "input_events": "data/reference/utc/compound_humid_heat_events.csv",
+  "input_panel": "data/reference/utc/hourly_multisource_panel.csv",
+  "input_aux": "data/reference/utc/eia930_aux_panel_wide.csv",
+  "output_event_features": "data/reference/utc/eia930_aux_event_features.csv",
+  "notes": [
+    "Forecast error is actual demand minus day-ahead forecast (MWh); percent metrics divide by actual demand.",
+    "Balance residual is NG - D - TI under the EIA sign convention; it is a diagnostic, not a physical imbalance claim.",
+    "No auxiliary values are imputed. Missingness is reported per event/window.",
+    "Regression tables are descriptive pathway/alternative-explanation checks, not causal estimates."
+  ]
+}

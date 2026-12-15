@@ -1,0 +1,130 @@
+{
+  "datasets": [
+    {
+      "id": "d_rq2_main",
+      "path": "rq2_main.csv",
+      "columns": {
+        "row_id": "string",
+        "kind": "string",
+        "label": "string",
+        "mean_recovery_h": "number",
+        "ci_low_h": "number",
+        "ci_high_h": "number",
+        "n": "number",
+        "censored_rate": "number"
+      },
+      "row_key": "row_id"
+    },
+    {
+      "id": "d_rq2_robustness",
+      "path": "rq2_robustness.csv",
+      "columns": {
+        "row_id": "string",
+        "label": "string",
+        "difference_h": "number",
+        "ci_low_h": "number",
+        "ci_high_h": "number",
+        "p_one_sided": "number",
+        "n_total": "number"
+      },
+      "row_key": "row_id"
+    },
+    {
+      "id": "d_rq2_validation",
+      "path": "rq2_validation.csv",
+      "columns": {
+        "row_id": "string",
+        "label": "string",
+        "difference_h": "number",
+        "ci_low_h": "number",
+        "ci_high_h": "number",
+        "p_one_sided": "number",
+        "n_total": "number",
+        "group": "string",
+        "status": "string"
+      },
+      "row_key": "row_id"
+    },
+    {
+      "id": "d_rq3_interaction",
+      "path": "rq3_interaction.csv",
+      "columns": {
+        "row_id": "string",
+        "label": "string",
+        "coef_h_per_c": "number",
+        "ci_low": "number",
+        "ci_high": "number",
+        "n": "number",
+        "group": "string",
+        "p": "number"
+      },
+      "row_key": "row_id"
+    },
+    {
+      "id": "d_rq4_dose",
+      "path": "rq4_dose.csv",
+      "columns": {
+        "row_id": "string",
+        "label": "string",
+        "gap_change_h": "number",
+        "ci_low_h": "number",
+        "ci_high_h": "number",
+        "n": "number",
+        "group": "string"
+      },
+      "row_key": "row_id"
+    }
+  ],
+  "figures": [
+    {
+      "id": "rq2_main",
+      "dataset_id": "d_rq2_main",
+      "visual": {
+        "width_mm": 178,
+        "height_mm": 112,
+        "font_size": 8,
+        "export_dpi": 300
+      }
+    },
+    {
+      "id": "rq2_robustness",
+      "dataset_id": "d_rq2_robustness",
+      "visual": {
+        "width_mm": 178,
+        "height_mm": 108,
+        "font_size": 8,
+        "export_dpi": 300
+      }
+    },
+    {
+      "id": "rq2_validation",
+      "dataset_id": "d_rq2_validation",
+      "visual": {
+        "width_mm": 184,
+        "height_mm": 160,
+        "font_size": 8,
+        "export_dpi": 300
+      }
+    },
+    {
+      "id": "rq3_interaction",
+      "dataset_id": "d_rq3_interaction",
+      "visual": {
+        "width_mm": 184,
+        "height_mm": 142,
+        "font_size": 8,
+        "export_dpi": 300
+      }
+    },
+    {
+      "id": "rq4_dose",
+      "dataset_id": "d_rq4_dose",
+      "visual": {
+        "width_mm": 184,
+        "height_mm": 132,
+        "font_size": 8,
+        "export_dpi": 300
+      }
+    }
+  ]
+}
